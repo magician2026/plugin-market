@@ -3,7 +3,7 @@
   "categories": [
     {
       "label": "媒体处理",
-      "count": 2242,
+      "count": 2263,
       "plugins": [
         {
           "name": "transmute-app/transmute",
@@ -47236,6 +47236,387 @@
             "deep-learning",
             "evolutionary-search",
             "optimizers"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "jangirrishabh/toyCarIRL",
+          "desc": "Implementation of Inverse Reinforcement Learning Algorithm on a toy car in a 2D world problem, (Apprenticeship Learning via Inverse Reinforcement Learning Abbeel & Ng, 2004)",
+          "stars": 177,
+          "forks": 44,
+          "license": "MIT",
+          "url": "https://github.com/jangirrishabh/toyCarIRL",
+          "updated": "2026-08-23T02:47:44Z",
+          "keyword": "algorithm toy",
+          "topics": [
+            "apprenticeship-learning",
+            "artificial-intelligence",
+            "inverse-reinforcement-learning",
+            "learning-from-demonstration",
+            "pygame",
+            "pymunk",
+            "python",
+            "reinforcement-learning",
+            "robotics"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "maciejkula/glove-python",
+          "desc": "Toy Python implementation of http://www-nlp.stanford.edu/projects/glove/",
+          "stars": 1251,
+          "forks": 317,
+          "license": "Apache-2.0",
+          "url": "https://github.com/maciejkula/glove-python",
+          "updated": "2026-11-19T19:22:10Z",
+          "keyword": "toy project",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "EmbarrassingMoment/ProceduralDrawingMaterialSamples",
+          "desc": "A collection of procedural drawing material samples for Unreal Engine (UE5). Useful for learning technical art and for reference in your projects.",
+          "stars": 166,
+          "forks": 15,
+          "license": "MIT",
+          "url": "https://github.com/EmbarrassingMoment/ProceduralDrawingMaterialSamples",
+          "updated": "2026-11-22T03:15:41Z",
+          "keyword": "project drawing",
+          "topics": [
+            "gamedev",
+            "material-samples",
+            "shader",
+            "ue5",
+            "ue5-project",
+            "unreal-engine-5"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "lijiejie/BBScan",
+          "desc": "A fast vulnerability scanner helps pentesters pinpoint possibly vulnerable targets from a large number of web servers",
+          "stars": 2371,
+          "forks": 582,
+          "license": "Apache-2.0",
+          "url": "https://github.com/lijiejie/BBScan",
+          "updated": "2026-11-19T19:46:59Z",
+          "keyword": "bbs",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Womsxd/MihoyoBBSTools",
+          "desc": "Womsxd/AutoMihoyoBBS，米游社相关脚本",
+          "stars": 1398,
+          "forks": 227,
+          "license": "MIT",
+          "url": "https://github.com/Womsxd/MihoyoBBSTools",
+          "updated": "2026-12-01T03:46:31Z",
+          "keyword": "bbs",
+          "topics": [
+            "genshin",
+            "genshin-impact"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "fengjinqi/website",
+          "desc": "django 开发的BBS博客项目， 此项目包含多用户注册，话题模块,发布文章，文章评论，课程、社区BBS以及消息提示，关注，采用邮箱注册，激活验证登录，以及QQ注册登录，招募作者发布教程在后台管理系统发布，  pc采用模板渲染，cms采用vue drf前后分离，登录采用JWT认证登录、移动端采用react开发，",
+          "stars": 356,
+          "forks": 94,
+          "license": "MIT",
+          "url": "https://github.com/fengjinqi/website",
+          "updated": "2026-11-19T21:11:58Z",
+          "keyword": "bbs",
+          "topics": [
+            "celery",
+            "django",
+            "django2",
+            "djangorestframework",
+            "python3",
+            "react",
+            "redis",
+            "rest-framework",
+            "supervisord",
+            "supervisord-supervisorctl"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "mixelpixx/KiCAD-MCP-Server",
+          "desc": "KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design.",
+          "stars": 3669,
+          "forks": 490,
+          "license": "MIT",
+          "url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+          "updated": "2026-12-02T05:03:35Z",
+          "keyword": "kicad",
+          "topics": [
+            "ai",
+            "claude",
+            "eda",
+            "electronics",
+            "hardware",
+            "kicad",
+            "llm",
+            "mcp",
+            "mcp-server",
+            "model-context-protocol",
+            "pcb",
+            "pcb-design",
+            "python",
+            "typescript"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Bouni/kicad-jlcpcb-tools",
+          "desc": "Plugin to generate BOM + CPL files for JLCPCB, assigning LCSC part numbers directly from the plugin, query the JLCPCB parts database, lookup datasheets and much more.",
+          "stars": 2168,
+          "forks": 182,
+          "license": "MIT",
+          "url": "https://github.com/Bouni/kicad-jlcpcb-tools",
+          "updated": "2026-12-02T06:12:44Z",
+          "keyword": "kicad",
+          "topics": [
+            "action-plugin",
+            "eda",
+            "hacktoberfest",
+            "jlc",
+            "jlcpcb",
+            "jlcpcb-assembly-service",
+            "kicad"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "yaqwsx/KiKit",
+          "desc": "Automation tools for KiCAD",
+          "stars": 2081,
+          "forks": 266,
+          "license": "MIT",
+          "url": "https://github.com/yaqwsx/KiKit",
+          "updated": "2026-12-02T01:02:18Z",
+          "keyword": "kicad",
+          "topics": [
+            "automation",
+            "kicad",
+            "panelization",
+            "pcb"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "aklofas/kicad-happy",
+          "desc": "AI coding agent skills for KiCad electronics design. Works with Claude Code and OpenAI Codex. Analyze schematics, review PCB layouts, EMC pre-compliance, SPICE simulation, download datasheets, source components, and prep boards for fabrication.",
+          "stars": 1802,
+          "forks": 161,
+          "license": "MIT",
+          "url": "https://github.com/aklofas/kicad-happy",
+          "updated": "2026-12-02T06:21:01Z",
+          "keyword": "kicad",
+          "topics": [
+            "ai-skills",
+            "bom-management",
+            "claude-code",
+            "codex",
+            "design-review",
+            "digikey",
+            "eda",
+            "electronics",
+            "emc",
+            "emc-compliance",
+            "gerber",
+            "hardware-design",
+            "jlcpcb",
+            "kicad",
+            "kicad-pcb",
+            "openai-codex",
+            "pcb-design",
+            "schematic-analysis",
+            "signal-integrity",
+            "spice-simulation"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "yaqwsx/Pinion",
+          "desc": "Generate interactive and nice-looking diagrams for your PCBs!",
+          "stars": 511,
+          "forks": 18,
+          "license": "MIT",
+          "url": "https://github.com/yaqwsx/Pinion",
+          "updated": "2026-11-27T09:29:59Z",
+          "keyword": "pcb-diagram",
+          "topics": [
+            "eda",
+            "kicad",
+            "pcb"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "rawpython/remi",
+          "desc": "Python REMote Interface library. Platform independent. In about 100 Kbytes, perfect for your diet.",
+          "stars": 3629,
+          "forks": 409,
+          "license": "Apache-2.0",
+          "url": "https://github.com/rawpython/remi",
+          "updated": "2026-11-26T06:09:07Z",
+          "keyword": "pythonic remote",
+          "topics": [
+            "gui",
+            "gui-library",
+            "platform-independent",
+            "python",
+            "remi",
+            "ui"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "mjg59/python-broadlink",
+          "desc": "Python module for controlling Broadlink RM2/3 (Pro) remote controls, A1 sensor platforms and SP2/3 smartplugs",
+          "stars": 1551,
+          "forks": 496,
+          "license": "MIT",
+          "url": "https://github.com/mjg59/python-broadlink",
+          "updated": "2026-11-30T03:10:53Z",
+          "keyword": "pythonic remote",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "diyan/pywinrm",
+          "desc": "Python library for Windows Remote Management (WinRM)",
+          "stars": 1142,
+          "forks": 274,
+          "license": "MIT",
+          "url": "https://github.com/diyan/pywinrm",
+          "updated": "2026-11-28T05:19:58Z",
+          "keyword": "pythonic remote",
+          "topics": [
+            "python",
+            "winrm"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "kevthehermit/RATDecoders",
+          "desc": "Python Decoders for Common Remote Access Trojans",
+          "stars": 1120,
+          "forks": 301,
+          "license": "MIT",
+          "url": "https://github.com/kevthehermit/RATDecoders",
+          "updated": "2026-11-19T19:12:08Z",
+          "keyword": "pythonic remote",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "gunnery/gunnery",
+          "desc": "Remote task execution tool",
+          "stars": 764,
+          "forks": 72,
+          "license": "Apache-2.0",
+          "url": "https://github.com/gunnery/gunnery",
+          "updated": "2026-11-20T09:10:10Z",
+          "keyword": "remote execution",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "cyberheartmi9/CVE-2017-12617",
+          "desc": "Apache Tomcat < 9.0.1 (Beta) / < 8.5.23 / < 8.0.47 / < 7.0.8 - JSP Upload Bypass / Remote Code Execution",
+          "stars": 399,
+          "forks": 119,
+          "license": "MIT",
+          "url": "https://github.com/cyberheartmi9/CVE-2017-12617",
+          "updated": "2026-11-27T11:40:32Z",
+          "keyword": "remote execution",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "SafeBreach-Labs/SirepRAT",
+          "desc": "Remote Command Execution as SYSTEM on Windows IoT Core (releases available for Python2.7 & Python3)",
+          "stars": 388,
+          "forks": 87,
+          "license": "BSD-3-Clause",
+          "url": "https://github.com/SafeBreach-Labs/SirepRAT",
+          "updated": "2026-11-26T00:04:26Z",
+          "keyword": "remote execution",
+          "topics": [
+            "exploit",
+            "iot-core",
+            "raspberry-pi",
+            "raspberrypi",
+            "rce",
+            "windows-iot"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ZZ-SOCMAP/CVE-2022-21907",
+          "desc": "HTTP Protocol Stack Remote Code Execution Vulnerability CVE-2022-21907",
+          "stars": 359,
+          "forks": 93,
+          "license": "MIT",
+          "url": "https://github.com/ZZ-SOCMAP/CVE-2022-21907",
+          "updated": "2026-11-28T08:11:55Z",
+          "keyword": "remote execution",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "jborean93/pypsexec",
+          "desc": "Remote Windows execution like PsExec on Python",
+          "stars": 140,
+          "forks": 39,
+          "license": "MIT",
+          "url": "https://github.com/jborean93/pypsexec",
+          "updated": "2026-11-27T05:56:30Z",
+          "keyword": "pythonic remote execution",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "runreal/unreal-mcp",
+          "desc": "MCP server for Unreal Engine that uses Unreal Python Remote Execution",
+          "stars": 121,
+          "forks": 28,
+          "license": "MIT",
+          "url": "https://github.com/runreal/unreal-mcp",
+          "updated": "2026-11-09T04:57:19Z",
+          "keyword": "pythonic remote execution",
+          "topics": [
+            "mcp",
+            "modelcontextprotocol",
+            "python",
+            "typescript",
+            "unreal",
+            "unreal-engine"
           ],
           "sub_label": "媒体处理",
           "cat_label": "媒体处理"
@@ -327656,5 +328037,5 @@
       ]
     }
   ],
-  "updated": "2026-12-01 23:40:28"
+  "updated": "2026-12-02 06:28:09"
 }
