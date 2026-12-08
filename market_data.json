@@ -3,7 +3,7 @@
   "categories": [
     {
       "label": "媒体处理",
-      "count": 3170,
+      "count": 3196,
       "plugins": [
         {
           "name": "transmute-app/transmute",
@@ -65573,6 +65573,523 @@
           "topics": [
             "document-clustering",
             "vector-similarity"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "AMinerOrg/aminer-research-skills",
+          "desc": "Official Research Skills Powered By AMiner.cn",
+          "stars": 110,
+          "forks": 22,
+          "license": "MIT",
+          "url": "https://github.com/AMinerOrg/aminer-research-skills",
+          "updated": "2026-12-08T01:52:45Z",
+          "keyword": "amine",
+          "topics": [
+            "academic-research",
+            "citation-verification",
+            "literature-review"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "lucidrains/denoising-diffusion-pytorch",
+          "desc": "Implementation of Denoising Diffusion Probabilistic Model in Pytorch",
+          "stars": 10733,
+          "forks": 1286,
+          "license": "MIT",
+          "url": "https://github.com/lucidrains/denoising-diffusion-pytorch",
+          "updated": "2026-12-08T11:55:52Z",
+          "keyword": "denoise",
+          "topics": [
+            "artificial-intelligence",
+            "deep-learning",
+            "generative-model",
+            "score-matching"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "openai/improved-diffusion",
+          "desc": "Release for Improved Denoising Diffusion Probabilistic Models",
+          "stars": 3858,
+          "forks": 543,
+          "license": "MIT",
+          "url": "https://github.com/openai/improved-diffusion",
+          "updated": "2026-12-08T06:22:18Z",
+          "keyword": "denoise",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "IDEA-Research/DINO",
+          "desc": "[ICLR 2023] Official implementation of the paper \"DINO: DETR with Improved DeNoising Anchor Boxes for End-to-End Object Detection\"",
+          "stars": 2869,
+          "forks": 308,
+          "license": "Apache-2.0",
+          "url": "https://github.com/IDEA-Research/DINO",
+          "updated": "2026-12-07T06:43:52Z",
+          "keyword": "denoise",
+          "topics": [
+            "computer-vision",
+            "deep-learning",
+            "object-detection"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ai-forever/Real-ESRGAN",
+          "desc": "PyTorch implementation of Real-ESRGAN model",
+          "stars": 657,
+          "forks": 224,
+          "license": "BSD-3-Clause",
+          "url": "https://github.com/ai-forever/Real-ESRGAN",
+          "updated": "2026-11-29T23:41:07Z",
+          "keyword": "esrgan",
+          "topics": [
+            "esrgan",
+            "python",
+            "pytorch",
+            "real-esrgan",
+            "real-world-super-resolution",
+            "super-resolution"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "jiaxi-jiang/FBCNN",
+          "desc": "Official Code for ICCV 2021 paper \"Towards Flexible Blind JPEG Artifacts Removal (FBCNN)\"",
+          "stars": 541,
+          "forks": 53,
+          "license": "Apache-2.0",
+          "url": "https://github.com/jiaxi-jiang/FBCNN",
+          "updated": "2026-12-04T04:58:56Z",
+          "keyword": "jpeg-compression",
+          "topics": [
+            "computer-vision",
+            "deep-learning",
+            "fbcnn",
+            "iccv2021",
+            "image-compression",
+            "image-denoising",
+            "image-forensics",
+            "image-processing",
+            "image-restoration",
+            "jpeg-artifacts-removal",
+            "jpeg-compression",
+            "jpeg-deblocking",
+            "pytorch"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "xinntao/BasicSR-examples",
+          "desc": "BasicSR-Examples illustrates how to easily use BasicSR in your own project",
+          "stars": 258,
+          "forks": 25,
+          "license": "MIT",
+          "url": "https://github.com/xinntao/BasicSR-examples",
+          "updated": "2026-12-08T10:34:20Z",
+          "keyword": "basicsr",
+          "topics": [
+            "basicsr",
+            "examples",
+            "restoration",
+            "super-resolution",
+            "template"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Fried-Rice-Lab/FriedRiceLab",
+          "desc": "Official repository of the Fried Rice Lab, including code resources of the following our works: ESWT [arXiv], etc. This repository also implements many useful features and out-of-the-box image restoration models.",
+          "stars": 211,
+          "forks": 27,
+          "license": "MIT",
+          "url": "https://github.com/Fried-Rice-Lab/FriedRiceLab",
+          "updated": "2026-04-01T08:27:37Z",
+          "keyword": "basicsr",
+          "topics": [
+            "basicsr",
+            "deep-learning",
+            "denoising",
+            "eswt",
+            "image-restoration",
+            "python",
+            "pytorch",
+            "super-resolution"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ckkelvinchan/BasicVSR_PlusPlus",
+          "desc": "Official repository of \"BasicVSR++: Improving Video Super-Resolution with Enhanced Propagation and Alignment\"",
+          "stars": 840,
+          "forks": 84,
+          "license": "Apache-2.0",
+          "url": "https://github.com/ckkelvinchan/BasicVSR_PlusPlus",
+          "updated": "2026-12-08T09:39:02Z",
+          "keyword": "basicvsr",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "xindongzhang/ECBSR",
+          "desc": "Edge-oriented Convolution Block for Real-time Super Resolution on Mobile Devices, ACM Multimedia 2021",
+          "stars": 393,
+          "forks": 51,
+          "license": "Apache-2.0",
+          "url": "https://github.com/xindongzhang/ECBSR",
+          "updated": "2026-12-08T02:24:53Z",
+          "keyword": "ecbsr",
+          "topics": [
+            "real-time",
+            "super-resolution"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "engindeniz/Cycle-Dehaze",
+          "desc": "[CVPR 2018 NTIRE Workshop] Cycle-Dehaze: Enhanced CycleGAN for Single Image Dehazing",
+          "stars": 168,
+          "forks": 43,
+          "license": "MIT",
+          "url": "https://github.com/engindeniz/Cycle-Dehaze",
+          "updated": "2026-11-14T07:49:55Z",
+          "keyword": "workshops enhanced",
+          "topics": [
+            "cycle-dehaze",
+            "cyclegan",
+            "gan",
+            "image-dehazing"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ddlee-cn/MuLUT",
+          "desc": "[ECCV 2022 & T-PAMI 2024] Multiple Look-Up Tables for Efficient Image Restoration",
+          "stars": 120,
+          "forks": 14,
+          "license": "MIT",
+          "url": "https://github.com/ddlee-cn/MuLUT",
+          "updated": "2026-11-16T10:05:21Z",
+          "keyword": "image-deblocking",
+          "topics": [
+            "image-deblocking",
+            "image-denoising",
+            "image-restoration",
+            "image-super-resolution"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Arnav0400/ViT-Slim",
+          "desc": "Official code for our CVPR'22 paper “Vision Transformer Slimming: Multi-Dimension Searching in Continuous Optimization Space”",
+          "stars": 250,
+          "forks": 21,
+          "license": "MIT",
+          "url": "https://github.com/Arnav0400/ViT-Slim",
+          "updated": "2026-10-23T20:51:13Z",
+          "keyword": "continuous optimization",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ermongroup/neuralsort",
+          "desc": "Code for \"Stochastic Optimization of Sorting Networks using Continuous Relaxations\", ICLR 2019.",
+          "stars": 150,
+          "forks": 26,
+          "license": "MIT",
+          "url": "https://github.com/ermongroup/neuralsort",
+          "updated": "2026-12-03T11:04:34Z",
+          "keyword": "continuous optimization",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "microsoft/sammo",
+          "desc": "A library for prompt engineering and optimization (SAMMO = Structure-aware Multi-Objective Metaprompt Optimization)",
+          "stars": 786,
+          "forks": 56,
+          "license": "MIT",
+          "url": "https://github.com/microsoft/sammo",
+          "updated": "2026-12-04T21:30:38Z",
+          "keyword": "optimization structure",
+          "topics": [
+            "llms",
+            "prompt-engineering",
+            "prompt-tuning"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "dingkeyan93/DISTS",
+          "desc": "IQA: Deep Image Structure and Texture Similarity Metric",
+          "stars": 496,
+          "forks": 48,
+          "license": "MIT",
+          "url": "https://github.com/dingkeyan93/DISTS",
+          "updated": "2026-12-06T16:02:04Z",
+          "keyword": "optimization structure",
+          "topics": [
+            "dists",
+            "image-quality-assessment",
+            "iqa",
+            "loss-functions",
+            "optimization",
+            "pytorch",
+            "quality-metrics",
+            "similarity",
+            "structure",
+            "texture"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "alibaba/atrex-kernel-agent",
+          "desc": "An end-to-end agent project for GPU kernel implementation, analysis, profiling, and iterative optimization. It helps an agent turn PyTorch logic or an existing kernel into a high-performance GPU kernel through a structured, profile-driven workflow.",
+          "stars": 242,
+          "forks": 44,
+          "license": "Apache-2.0",
+          "url": "https://github.com/alibaba/atrex-kernel-agent",
+          "updated": "2026-12-08T09:34:38Z",
+          "keyword": "optimization structure",
+          "topics": [
+            "agent",
+            "agentic-workflow",
+            "amd-gpu",
+            "autoresearch",
+            "gpu",
+            "gpu-kernel",
+            "gpu-programming",
+            "kernel-generation",
+            "nvidia-gpu",
+            "self-improving-agent",
+            "skills"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "DerwenAI/strwythura",
+          "desc": "Strwythura: construct an entity-resolved knowledge graph from structured data sources and unstructured content sources, implementing an ontology pipeline, plus context engineering for optimizing AI application outcomes within a specific domain. This produces a Streamlit app, with MLOps instrumentation.",
+          "stars": 234,
+          "forks": 27,
+          "license": "MIT",
+          "url": "https://github.com/DerwenAI/strwythura",
+          "updated": "2026-11-24T19:12:27Z",
+          "keyword": "optimization structure",
+          "topics": [
+            "dspy",
+            "entity-embedding",
+            "entity-linking",
+            "entity-resolution",
+            "entity-resolved-knowledge-graph",
+            "epistemic-literacy",
+            "graphrag",
+            "machine-learning",
+            "named-entity-recognition",
+            "ontology",
+            "ontology-pipeline",
+            "semantic-expansion",
+            "semantic-random-walk",
+            "textgraphs",
+            "unstructured-data",
+            "vector-database"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "MTrajK/coding-problems",
+          "desc": "Solutions for various coding/algorithmic problems and many useful resources for learning algorithms and data structures",
+          "stars": 3405,
+          "forks": 629,
+          "license": "MIT",
+          "url": "https://github.com/MTrajK/coding-problems",
+          "updated": "2026-12-06T14:55:32Z",
+          "keyword": "structure learning",
+          "topics": [
+            "algorithms",
+            "coding-problem",
+            "data-structures",
+            "education",
+            "interview",
+            "learn",
+            "leetcode",
+            "problem-solving",
+            "python"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "py-why/causal-learn",
+          "desc": "Causal Discovery in Python. Learning causality from data.",
+          "stars": 1734,
+          "forks": 289,
+          "license": "MIT",
+          "url": "https://github.com/py-why/causal-learn",
+          "updated": "2026-12-08T00:05:28Z",
+          "keyword": "structure learning",
+          "topics": [
+            "causal",
+            "causal-discovery",
+            "causal-inference",
+            "causal-learning",
+            "causal-representation-learning",
+            "causality",
+            "confounder",
+            "graph",
+            "hidden-causal",
+            "independence-tests",
+            "python",
+            "statistics",
+            "structure",
+            "tetrad",
+            "time-series"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "hustvl/MapTR",
+          "desc": "[ICLR'23 Spotlight & ECCV'24 & IJCV'24] MapTR: Structured Modeling and Learning for Online Vectorized HD Map Construction",
+          "stars": 1576,
+          "forks": 255,
+          "license": "MIT",
+          "url": "https://github.com/hustvl/MapTR",
+          "updated": "2026-12-04T09:59:37Z",
+          "keyword": "structure learning",
+          "topics": [
+            "autonomous-driving",
+            "bev",
+            "end-to-end",
+            "iclr2023",
+            "online-hdmap-construction",
+            "real-time",
+            "shape-representation",
+            "transformer",
+            "vectorized-hdmap"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "kelvins/algorithms-and-data-structures",
+          "desc": ":abacus: Algorithms and Data Structures in several Programming Languages",
+          "stars": 1086,
+          "forks": 275,
+          "license": "MIT",
+          "url": "https://github.com/kelvins/algorithms-and-data-structures",
+          "updated": "2026-11-19T19:33:57Z",
+          "keyword": "structure learning",
+          "topics": [
+            "algorithms",
+            "data-structures-and-algorithms",
+            "education",
+            "hacktoberfest",
+            "learning",
+            "practice",
+            "searching-algorithms",
+            "sorting-algorithms"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "google-research/morph-net",
+          "desc": "Fast & Simple Resource-Constrained Learning of Deep Network Structure",
+          "stars": 1042,
+          "forks": 151,
+          "license": "Apache-2.0",
+          "url": "https://github.com/google-research/morph-net",
+          "updated": "2026-12-03T08:40:33Z",
+          "keyword": "structure learning",
+          "topics": [
+            "automl",
+            "deep-learning",
+            "machine-learning",
+            "neural-architecture-search",
+            "python",
+            "tensorflow"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Lizhi-sjtu/DRL-code-pytorch",
+          "desc": "Concise pytorch implements of DRL algorithms, including REINFORCE, A2C, DQN, PPO(discrete and continuous), DDPG, TD3, SAC.",
+          "stars": 1495,
+          "forks": 205,
+          "license": "MIT",
+          "url": "https://github.com/Lizhi-sjtu/DRL-code-pytorch",
+          "updated": "2026-12-05T13:15:27Z",
+          "keyword": "ddpg continuous",
+          "topics": [
+            "ddpg-pytorch",
+            "dqn-pytorch",
+            "ppo-gru",
+            "ppo-lstm",
+            "ppo-pytorch",
+            "pytorch",
+            "rainbow-dqn",
+            "reinforcement-learning",
+            "sac-pytorch",
+            "td3-pytorch"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ikostrikov/pytorch-ddpg-naf",
+          "desc": "Implementation of algorithms for continuous control (DDPG and NAF).",
+          "stars": 312,
+          "forks": 69,
+          "license": "MIT",
+          "url": "https://github.com/ikostrikov/pytorch-ddpg-naf",
+          "updated": "2026-08-21T12:41:43Z",
+          "keyword": "ddpg continuous",
+          "topics": [
+            "ddpg",
+            "deep-deterministic-policy-gradient",
+            "deep-learning",
+            "pytorch",
+            "reinforcement-learning"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "stevenpjg/ddpg-aigym",
+          "desc": "Continuous control with deep reinforcement learning - Deep Deterministic Policy Gradient (DDPG) algorithm implemented in OpenAI Gym environments",
+          "stars": 275,
+          "forks": 71,
+          "license": "MIT",
+          "url": "https://github.com/stevenpjg/ddpg-aigym",
+          "updated": "2026-10-23T04:20:08Z",
+          "keyword": "ddpg continuous",
+          "topics": [
+            "deep-learning",
+            "reinforcement-learning",
+            "tensorflow"
           ],
           "sub_label": "媒体处理",
           "cat_label": "媒体处理"
@@ -345993,5 +346510,5 @@
       ]
     }
   ],
-  "updated": "2026-12-08 11:34:00"
+  "updated": "2026-12-08 16:30:00"
 }
