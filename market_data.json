@@ -3,7 +3,7 @@
   "categories": [
     {
       "label": "媒体处理",
-      "count": 3443,
+      "count": 3461,
       "plugins": [
         {
           "name": "transmute-app/transmute",
@@ -70846,6 +70846,339 @@
             "implicit-field",
             "point-cloud",
             "reconstruction"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "HKUDS/MiniRAG",
+          "desc": "[ACL2026] \"MiniRAG: Making RAG Simpler with Small and Open-Sourced Language Models\"",
+          "stars": 2046,
+          "forks": 260,
+          "license": "MIT",
+          "url": "https://github.com/HKUDS/MiniRAG",
+          "updated": "2026-12-10T14:45:48Z",
+          "keyword": "model small",
+          "topics": [
+            "large-language-models",
+            "rag",
+            "retrieval-augmented-generation"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "strands-labs/strands-decider",
+          "desc": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision.",
+          "stars": 1357,
+          "forks": 146,
+          "license": "Apache-2.0",
+          "url": "https://github.com/strands-labs/strands-decider",
+          "updated": "2026-12-10T13:29:04Z",
+          "keyword": "model small",
+          "topics": [
+            "ai",
+            "machine-learning",
+            "natural-language-understanding",
+            "python",
+            "strands-agents",
+            "strands-labs",
+            "system-one",
+            "system-one-models"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "DLYuanGod/TinyGPT-V",
+          "desc": "TinyGPT-V: Efficient Multimodal Large Language Model via Small Backbones",
+          "stars": 1315,
+          "forks": 80,
+          "license": "BSD-3-Clause",
+          "url": "https://github.com/DLYuanGod/TinyGPT-V",
+          "updated": "2026-12-02T00:14:35Z",
+          "keyword": "model small",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "TinyLLaVA/TinyLLaVA_Factory",
+          "desc": "A Framework of Small-scale Large Multimodal Models",
+          "stars": 1012,
+          "forks": 100,
+          "license": "Apache-2.0",
+          "url": "https://github.com/TinyLLaVA/TinyLLaVA_Factory",
+          "updated": "2026-12-10T09:31:53Z",
+          "keyword": "model small",
+          "topics": [
+            "large-multimodal-models",
+            "llama",
+            "llava",
+            "nlp",
+            "tinyllama",
+            "transformers",
+            "vision-language"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "xuchen-ethz/snarf",
+          "desc": "Official code release for ICCV 2021 paper SNARF: Differentiable Forward Skinning for Animating Non-rigid Neural Implicit Shapes.",
+          "stars": 297,
+          "forks": 29,
+          "license": "MIT",
+          "url": "https://github.com/xuchen-ethz/snarf",
+          "updated": "2026-03-25T07:32:51Z",
+          "keyword": "implicit-functions",
+          "topics": [
+            "3d",
+            "3d-vision",
+            "animation",
+            "computer-graphics",
+            "computer-vision",
+            "iccv",
+            "iccv2021",
+            "implicit-functions",
+            "neural-network",
+            "skinning"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "locustio/locust",
+          "desc": "Write scalable load tests in plain Python 🚗💨",
+          "stars": 28334,
+          "forks": 3287,
+          "license": "MIT",
+          "url": "https://github.com/locustio/locust",
+          "updated": "2026-12-10T14:55:09Z",
+          "keyword": "scalable",
+          "topics": [
+            "benchmarking",
+            "http",
+            "load-generator",
+            "load-test",
+            "load-testing",
+            "load-tests",
+            "locust",
+            "performance",
+            "performance-testing",
+            "python",
+            "socketio"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "scikit-learn/scikit-learn",
+          "desc": "scikit-learn: machine learning in Python",
+          "stars": 68548,
+          "forks": 27779,
+          "license": "BSD-3-Clause",
+          "url": "https://github.com/scikit-learn/scikit-learn",
+          "updated": "2026-12-10T11:56:58Z",
+          "keyword": "learning",
+          "topics": [
+            "data-analysis",
+            "data-science",
+            "machine-learning",
+            "python",
+            "statistics"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "castorini/pyserini",
+          "desc": "Pyserini is a Python toolkit for reproducible information retrieval research with sparse and dense representations.",
+          "stars": 2246,
+          "forks": 706,
+          "license": "Apache-2.0",
+          "url": "https://github.com/castorini/pyserini",
+          "updated": "2026-12-06T20:42:30Z",
+          "keyword": "representations",
+          "topics": [
+            "information-retrieval"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "allenai/bilm-tf",
+          "desc": "Tensorflow implementation of contextualized word representations from bi-directional language models",
+          "stars": 1609,
+          "forks": 445,
+          "license": "Apache-2.0",
+          "url": "https://github.com/allenai/bilm-tf",
+          "updated": "2026-10-19T10:34:55Z",
+          "keyword": "representations",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "tinyvision/SOLIDER",
+          "desc": "A Semantic Controllable Self-Supervised Learning Framework to learn general human representations from massive unlabeled human images, which can benefit downstream human-centric tasks to the maximum extent",
+          "stars": 1512,
+          "forks": 234,
+          "license": "Apache-2.0",
+          "url": "https://github.com/tinyvision/SOLIDER",
+          "updated": "2026-12-03T13:54:28Z",
+          "keyword": "representations",
+          "topics": [
+            "cvpr2023",
+            "human-centric",
+            "self-supervised-learning"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "py-why/dowhy",
+          "desc": "DoWhy is a Python library for causal inference that supports explicit modeling and testing of causal assumptions. DoWhy is based on a unified language for causal inference, combining causal graphical models and potential outcomes frameworks.",
+          "stars": 8436,
+          "forks": 1083,
+          "license": "MIT",
+          "url": "https://github.com/py-why/dowhy",
+          "updated": "2026-12-10T09:30:02Z",
+          "keyword": "inference-framework",
+          "topics": [
+            "bayesian-networks",
+            "causal-inference",
+            "causal-machine-learning",
+            "causal-models",
+            "causality",
+            "data-science",
+            "do-calculus",
+            "graphical-models",
+            "machine-learning",
+            "python3",
+            "treatment-effects"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "athms/mad-lab",
+          "desc": "A MAD laboratory to improve AI architecture designs 🧪",
+          "stars": 153,
+          "forks": 21,
+          "license": "MIT",
+          "url": "https://github.com/athms/mad-lab",
+          "updated": "2026-10-31T14:56:12Z",
+          "keyword": "architecture improved",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Ning-Ding/Implementation-CVPR2015-CNN-for-ReID",
+          "desc": "Implementation for CVPR 2015 Paper: \"An Improved Deep Learning Architecture for Person Re-Identification\".",
+          "stars": 147,
+          "forks": 70,
+          "license": "MIT",
+          "url": "https://github.com/Ning-Ding/Implementation-CVPR2015-CNN-for-ReID",
+          "updated": "2025-11-09T15:00:40Z",
+          "keyword": "architecture improved",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "facebookresearch/shaDow_GNN",
+          "desc": "[NeurIPS 2021]: Improve the GNN expressivity and scalability by decoupling the depth and receptive field of state-of-the-art GNN architectures",
+          "stars": 136,
+          "forks": 15,
+          "license": "MIT",
+          "url": "https://github.com/facebookresearch/shaDow_GNN",
+          "updated": "2026-09-05T15:15:40Z",
+          "keyword": "architecture improved",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "hendrycks/GELUs",
+          "desc": "A smoother activation function (undergrad code)",
+          "stars": 117,
+          "forks": 20,
+          "license": "MIT",
+          "url": "https://github.com/hendrycks/GELUs",
+          "updated": "2026-06-03T05:50:53Z",
+          "keyword": "activation function",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "1Konny/Beta-VAE",
+          "desc": "Pytorch implementation of β-VAE",
+          "stars": 573,
+          "forks": 122,
+          "license": "MIT",
+          "url": "https://github.com/1Konny/Beta-VAE",
+          "updated": "2026-07-27T06:29:08Z",
+          "keyword": "beta-vae",
+          "topics": [
+            "beta-vae",
+            "celeba",
+            "chairs-dataset",
+            "disentangled-representations",
+            "dsprites",
+            "unsupervised-learning",
+            "vae"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "EugenHotaj/pytorch-generative",
+          "desc": "Easy generative modeling in PyTorch",
+          "stars": 439,
+          "forks": 70,
+          "license": "MIT",
+          "url": "https://github.com/EugenHotaj/pytorch-generative",
+          "updated": "2026-10-18T00:59:09Z",
+          "keyword": "beta-vae",
+          "topics": [
+            "autoregressive-neural-networks",
+            "beta-vae",
+            "generative-models",
+            "image-generation",
+            "image-gpt",
+            "paper-implementations",
+            "pixelcnn",
+            "pixelsnail",
+            "pytorch-generative",
+            "variational-autoencoders",
+            "vd-vae",
+            "vq-vae"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "1Konny/FactorVAE",
+          "desc": "Pytorch implementation of FactorVAE proposed in Disentangling by Factorising(http://arxiv.org/abs/1802.05983)",
+          "stars": 288,
+          "forks": 54,
+          "license": "MIT",
+          "url": "https://github.com/1Konny/FactorVAE",
+          "updated": "2026-10-30T19:22:31Z",
+          "keyword": "beta-vae",
+          "topics": [
+            "beta-vae",
+            "celeba",
+            "chairs-dataset",
+            "disentangled-representations",
+            "dsprites",
+            "factor-vae",
+            "factorvae",
+            "unsupervised-learning",
+            "vae"
           ],
           "sub_label": "媒体处理",
           "cat_label": "媒体处理"
@@ -351266,5 +351599,5 @@
       ]
     }
   ],
-  "updated": "2026-12-10 03:55:13"
+  "updated": "2026-12-10 14:59:54"
 }
