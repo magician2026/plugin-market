@@ -3,7 +3,7 @@
   "categories": [
     {
       "label": "媒体处理",
-      "count": 3517,
+      "count": 3543,
       "plugins": [
         {
           "name": "transmute-app/transmute",
@@ -72294,6 +72294,457 @@
             "pifuhd",
             "python",
             "pytorch"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ModelTC/LightX2V",
+          "desc": "Lightweight Image Video Action Generation Inference Framework",
+          "stars": 3070,
+          "forks": 314,
+          "license": "Apache-2.0",
+          "url": "https://github.com/ModelTC/LightX2V",
+          "updated": "2026-12-10T12:23:55Z",
+          "keyword": "hunyuan-video",
+          "topics": [
+            "auto-regressive-diffusion-model",
+            "diffusion-models",
+            "dreamzero",
+            "hunyuan-video",
+            "lingbot-world",
+            "ltx-video",
+            "qwen-image",
+            "video-generation",
+            "wan-video",
+            "world-models"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "chengzeyi/Comfy-WaveSpeed",
+          "desc": "https://wavespeed.ai/ [WIP] The all in one inference optimization solution for ComfyUI, universal, flexible, and fast.",
+          "stars": 1239,
+          "forks": 70,
+          "license": "MIT",
+          "url": "https://github.com/chengzeyi/Comfy-WaveSpeed",
+          "updated": "2026-12-10T05:03:03Z",
+          "keyword": "hunyuan-video",
+          "topics": [
+            "comfyui",
+            "comfyui-custom-nodes",
+            "comfyui-nodes",
+            "diffusion-models",
+            "first-block-cache",
+            "flux",
+            "hunyuan-video",
+            "inference-optimization",
+            "torch-compile",
+            "wan",
+            "wavespeed"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "svg-project/Sparse-VideoGen",
+          "desc": "[ICML2025, NeurIPS2025 Spotlight] Sparse VideoGen 1 & 2: Accelerating Video Diffusion Transformers with Sparse Attention",
+          "stars": 714,
+          "forks": 48,
+          "license": "Apache-2.0",
+          "url": "https://github.com/svg-project/Sparse-VideoGen",
+          "updated": "2026-12-10T14:07:24Z",
+          "keyword": "hunyuan-video",
+          "topics": [
+            "diffusion",
+            "diffusion-model",
+            "efficientml",
+            "hunyuan-video",
+            "sparse-attention",
+            "wan"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "bernwang/latte",
+          "desc": "LATTE: Accelerating LiDAR Point Cloud Annotation via Sensor Fusion, One-Click Annotation, and Tracking",
+          "stars": 449,
+          "forks": 155,
+          "license": "Apache-2.0",
+          "url": "https://github.com/bernwang/latte",
+          "updated": "2026-12-08T07:39:39Z",
+          "keyword": "latte",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Sunagatov/Iced-Latte-QA",
+          "desc": "a online Marketplace for coffee retail (QA)",
+          "stars": 137,
+          "forks": 30,
+          "license": "MIT",
+          "url": "https://github.com/Sunagatov/Iced-Latte-QA",
+          "updated": "2026-11-07T23:12:50Z",
+          "keyword": "latte",
+          "topics": [
+            "python",
+            "qa-automation-test"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "chaojie/ComfyUI-Open-Sora",
+          "desc": "",
+          "stars": 108,
+          "forks": 17,
+          "license": "Apache-2.0",
+          "url": "https://github.com/chaojie/ComfyUI-Open-Sora",
+          "updated": "2026-11-03T08:41:41Z",
+          "keyword": "open-sora",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "aigc-apps/EasyAnimate",
+          "desc": "📺 An End-to-End Solution for High-Resolution and Long Video Generation Based on Transformer Diffusion",
+          "stars": 2267,
+          "forks": 187,
+          "license": "Apache-2.0",
+          "url": "https://github.com/aigc-apps/EasyAnimate",
+          "updated": "2026-12-08T14:57:19Z",
+          "keyword": "diffusion-transformer",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "BytedTsinghua-SIA/MemAgent",
+          "desc": "A MemAgent framework that can be extrapolated to 3.5M, along with a training framework for RL training of any agent workflow.",
+          "stars": 1118,
+          "forks": 75,
+          "license": "Apache-2.0",
+          "url": "https://github.com/BytedTsinghua-SIA/MemAgent",
+          "updated": "2026-12-08T14:14:18Z",
+          "keyword": "extrapolation",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "jzhang38/EasyContext",
+          "desc": "Memory optimization and training recipes to extrapolate language models' context length to 1 million tokens, with minimal hardware.",
+          "stars": 759,
+          "forks": 51,
+          "license": "Apache-2.0",
+          "url": "https://github.com/jzhang38/EasyContext",
+          "updated": "2026-12-09T16:47:39Z",
+          "keyword": "extrapolation",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "guyyariv/DyPE",
+          "desc": "[ICML 2026] Official implementation for \"DyPE: Dynamic Position Extrapolation for Ultra High Resolution Diffusion\".",
+          "stars": 361,
+          "forks": 39,
+          "license": "MIT",
+          "url": "https://github.com/guyyariv/DyPE",
+          "updated": "2026-10-28T04:25:25Z",
+          "keyword": "extrapolation",
+          "topics": [
+            "diffusion",
+            "flow-matching",
+            "flux",
+            "high-resolution-image",
+            "icml-2026",
+            "image-generation",
+            "positional-encoding",
+            "rope",
+            "t2i",
+            "text2image"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "jasonppy/VoiceStar",
+          "desc": "VoiceStar: Robust, Duration-controllable TTS that can Extrapolate",
+          "stars": 316,
+          "forks": 33,
+          "license": "MIT",
+          "url": "https://github.com/jasonppy/VoiceStar",
+          "updated": "2026-12-06T06:35:54Z",
+          "keyword": "extrapolation",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "lukasHoel/text2room",
+          "desc": "Text2Room generates textured 3D meshes from a given text prompt using 2D text-to-image models (ICCV2023).",
+          "stars": 1094,
+          "forks": 72,
+          "license": "MIT",
+          "url": "https://github.com/lukasHoel/text2room",
+          "updated": "2026-11-19T22:52:27Z",
+          "keyword": "text2",
+          "topics": [
+            "3d-generation",
+            "diffusion-models",
+            "mesh-generation",
+            "text-to-image"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "bravekingzhang/text2video",
+          "desc": "半个神器👉一键文本转视频的工具",
+          "stars": 1048,
+          "forks": 182,
+          "license": "MIT",
+          "url": "https://github.com/bravekingzhang/text2video",
+          "updated": "2026-12-07T16:08:22Z",
+          "keyword": "text2",
+          "topics": [
+            "edge-tts",
+            "stable-diffusion",
+            "text2video"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "mansimov/text2image",
+          "desc": "Generating Images from Captions with Attention",
+          "stars": 590,
+          "forks": 121,
+          "license": "MIT",
+          "url": "https://github.com/mansimov/text2image",
+          "updated": "2026-08-17T16:21:34Z",
+          "keyword": "text2",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "haoheliu/AudioLDM-training-finetuning",
+          "desc": "AudioLDM training, finetuning, evaluation and inference.",
+          "stars": 306,
+          "forks": 57,
+          "license": "MIT",
+          "url": "https://github.com/haoheliu/AudioLDM-training-finetuning",
+          "updated": "2026-11-19T23:01:58Z",
+          "keyword": "finetuning inference",
+          "topics": [
+            "audiogeneration",
+            "diffusion-models"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "taprosoft/llm_finetuning",
+          "desc": "Convenient wrapper for fine-tuning and inference of Large Language Models (LLMs) with several quantization techniques (GTPQ, bitsandbytes)",
+          "stars": 143,
+          "forks": 22,
+          "license": "Apache-2.0",
+          "url": "https://github.com/taprosoft/llm_finetuning",
+          "updated": "2026-12-01T18:49:46Z",
+          "keyword": "finetuning inference",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "showlab/Tune-A-Video",
+          "desc": "[ICCV 2023] Tune-A-Video: One-Shot Tuning of Image Diffusion Models for Text-to-Video Generation",
+          "stars": 4348,
+          "forks": 385,
+          "license": "Apache-2.0",
+          "url": "https://github.com/showlab/Tune-A-Video",
+          "updated": "2026-12-08T02:55:29Z",
+          "keyword": "image-to-video-generation",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "bmwas/InfiniteTalk",
+          "desc": "​​Unlimited-length talking video generation​​ that supports image-to-video and video-to-video generation",
+          "stars": 147,
+          "forks": 19,
+          "license": "Apache-2.0",
+          "url": "https://github.com/bmwas/InfiniteTalk",
+          "updated": "2026-11-04T18:11:46Z",
+          "keyword": "​​unlimited-length talking",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "MeiGen-AI/MultiTalk",
+          "desc": "[NeurIPS 2025] Let Them Talk: Audio-Driven Multi-Person Conversational Video Generation",
+          "stars": 3050,
+          "forks": 501,
+          "license": "Apache-2.0",
+          "url": "https://github.com/MeiGen-AI/MultiTalk",
+          "updated": "2026-12-09T00:54:48Z",
+          "keyword": "talking video",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "kurbaitaev/ghost-editor",
+          "desc": "Open-source AI video editor for Claude Code. Raw talking-head take in, finished reel out. 19 styles.",
+          "stars": 1269,
+          "forks": 224,
+          "license": "MIT",
+          "url": "https://github.com/kurbaitaev/ghost-editor",
+          "updated": "2026-12-10T22:11:30Z",
+          "keyword": "talking video",
+          "topics": [
+            "agent-skills",
+            "ai-video-editor",
+            "capcut-alternative",
+            "captions",
+            "claude-code",
+            "claude-skills",
+            "codex",
+            "content-creation",
+            "hyperframes",
+            "instagram-reels",
+            "motion-graphics",
+            "opus-clip-alternative",
+            "reels",
+            "short-form-video",
+            "submagic-alternative",
+            "subtitles",
+            "talking-head",
+            "tiktok",
+            "video-editing",
+            "youtube-shorts"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "memoavatar/memo",
+          "desc": "[TMLR] Memory-Guided Diffusion for Expressive Talking Video Generation",
+          "stars": 1071,
+          "forks": 105,
+          "license": "Apache-2.0",
+          "url": "https://github.com/memoavatar/memo",
+          "updated": "2026-12-03T04:08:11Z",
+          "keyword": "talking video",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ACE-Music/ACE-Step-1.5",
+          "desc": "The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices.",
+          "stars": 15750,
+          "forks": 2101,
+          "license": "MIT",
+          "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+          "updated": "2026-12-11T01:52:13Z",
+          "keyword": "generation​​ supports",
+          "topics": [
+            "text2music"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "OpenDCAI/OpenWorldLib",
+          "desc": "Unified Codebase for Advanced World Models.",
+          "stars": 897,
+          "forks": 54,
+          "license": "Apache-2.0",
+          "url": "https://github.com/OpenDCAI/OpenWorldLib",
+          "updated": "2026-12-08T09:58:38Z",
+          "keyword": "lingbot-world",
+          "topics": [
+            "3d-scene-generation",
+            "awesome-world-model",
+            "diffusion-models",
+            "gaussian-splatting",
+            "hunyuan-world",
+            "lingbot-world",
+            "simulator",
+            "vggt",
+            "video-editing",
+            "vla",
+            "vlm",
+            "world-model",
+            "world-models"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "imoneoi/openchat",
+          "desc": "OpenChat: Advancing Open-source Language Models with Imperfect Data",
+          "stars": 5474,
+          "forks": 424,
+          "license": "Apache-2.0",
+          "url": "https://github.com/imoneoi/openchat",
+          "updated": "2026-12-09T05:52:59Z",
+          "keyword": "advancing open-source",
+          "topics": [
+            "large-language-models",
+            "open-source",
+            "transformers"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "mit-han-lab/temporal-shift-module",
+          "desc": "[ICCV 2019] TSM: Temporal Shift Module for Efficient Video Understanding",
+          "stars": 2228,
+          "forks": 422,
+          "license": "MIT",
+          "url": "https://github.com/mit-han-lab/temporal-shift-module",
+          "updated": "2026-11-29T04:29:49Z",
+          "keyword": "efficient video",
+          "topics": [
+            "acceleration",
+            "efficient-model",
+            "low-latency",
+            "nvidia-jetson-nano",
+            "temporal-modeling",
+            "tsm",
+            "video-understanding"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "rezoo/movis",
+          "desc": "Python library for video editing, presentation video generation, motion graphics, shader art coding, and other video production tasks",
+          "stars": 488,
+          "forks": 48,
+          "license": "MIT",
+          "url": "https://github.com/rezoo/movis",
+          "updated": "2026-11-27T02:13:09Z",
+          "keyword": "video production",
+          "topics": [
+            "animation",
+            "animation-engine",
+            "motion-graphics",
+            "python",
+            "video",
+            "video-editing",
+            "video-processing"
           ],
           "sub_label": "媒体处理",
           "cat_label": "媒体处理"
@@ -352714,5 +353165,5 @@
       ]
     }
   ],
-  "updated": "2026-12-10 20:44:20"
+  "updated": "2026-12-11 02:16:14"
 }
