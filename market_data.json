@@ -3,7 +3,7 @@
   "categories": [
     {
       "label": "媒体处理",
-      "count": 3579,
+      "count": 3610,
       "plugins": [
         {
           "name": "transmute-app/transmute",
@@ -73419,6 +73419,627 @@
             "policy-gradient",
             "reinforcement-learning",
             "tensorflow"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "kwuking/TimeMixer",
+          "desc": "[ICLR 2024] Official implementation of \"TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting\"",
+          "stars": 1999,
+          "forks": 239,
+          "license": "Apache-2.0",
+          "url": "https://github.com/kwuking/TimeMixer",
+          "updated": "2026-12-06T07:51:20Z",
+          "keyword": "mixer",
+          "topics": [
+            "deep-learning",
+            "machine-learning",
+            "time-series",
+            "time-series-analysis",
+            "time-series-forecasting"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "lucidrains/mlp-mixer-pytorch",
+          "desc": "An All-MLP solution for Vision, from Google AI",
+          "stars": 1066,
+          "forks": 107,
+          "license": "MIT",
+          "url": "https://github.com/lucidrains/mlp-mixer-pytorch",
+          "updated": "2026-11-19T22:12:40Z",
+          "keyword": "mixer",
+          "topics": [
+            "deep-learning",
+            "vision"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "GeorgeFilipkin/pulsemixer",
+          "desc": "CLI and curses mixer for PulseAudio",
+          "stars": 809,
+          "forks": 57,
+          "license": "MIT",
+          "url": "https://github.com/GeorgeFilipkin/pulsemixer",
+          "updated": "2026-12-09T23:43:23Z",
+          "keyword": "mixer",
+          "topics": [
+            "audio",
+            "cli",
+            "console",
+            "curses",
+            "linux",
+            "mixer",
+            "pulseaudio",
+            "sound",
+            "terminal",
+            "tui"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "theRealCarneiro/pulsemeeter",
+          "desc": "A pulseaudio and pipewire audio mixer inspired by voicemeeter",
+          "stars": 798,
+          "forks": 41,
+          "license": "MIT",
+          "url": "https://github.com/theRealCarneiro/pulsemeeter",
+          "updated": "2026-12-09T19:50:33Z",
+          "keyword": "mixer",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "scikit-multilearn/scikit-multilearn",
+          "desc": "A scikit-learn based module for multi-label et. al. classification",
+          "stars": 955,
+          "forks": 177,
+          "license": "BSD-2-Clause",
+          "url": "https://github.com/scikit-multilearn/scikit-multilearn",
+          "updated": "2026-11-29T07:28:41Z",
+          "keyword": "multi-label-classification",
+          "topics": [
+            "classification",
+            "clustering",
+            "label-prediction",
+            "machine-learning",
+            "multi-label",
+            "partitioning",
+            "scikit",
+            "scikit-learn",
+            "scikit-multilearn"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Alibaba-MIIL/ASL",
+          "desc": "Official Pytorch Implementation of: \"Asymmetric Loss For Multi-Label Classification\"(ICCV, 2021) paper",
+          "stars": 810,
+          "forks": 102,
+          "license": "MIT",
+          "url": "https://github.com/Alibaba-MIIL/ASL",
+          "updated": "2026-11-06T21:53:19Z",
+          "keyword": "multi-label-classification",
+          "topics": [
+            "classification",
+            "detection",
+            "loss",
+            "multi-label-classification"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "swabhs/open-sesame",
+          "desc": "A frame-semantic parsing system based on a softmax-margin SegRNN.",
+          "stars": 243,
+          "forks": 69,
+          "license": "Apache-2.0",
+          "url": "https://github.com/swabhs/open-sesame",
+          "updated": "2026-11-10T02:06:53Z",
+          "keyword": "semantic-softmax",
+          "topics": [
+            "crf",
+            "deep-learning",
+            "dynet",
+            "frame-semantic-parsing",
+            "natural-language-processing",
+            "nlp",
+            "python27"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "songhan/Deep-Compression-AlexNet",
+          "desc": "Deep Compression on AlexNet",
+          "stars": 672,
+          "forks": 207,
+          "license": "BSD-2-Clause",
+          "url": "https://github.com/songhan/Deep-Compression-AlexNet",
+          "updated": "2026-11-15T22:53:48Z",
+          "keyword": "alexnet",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "huxiaoman7/PaddlePaddle_code",
+          "desc": "用PaddlePaddle和Tensorflow实现常用的深度学习算法",
+          "stars": 586,
+          "forks": 201,
+          "license": "Apache-2.0",
+          "url": "https://github.com/huxiaoman7/PaddlePaddle_code",
+          "updated": "2026-11-19T20:41:02Z",
+          "keyword": "alexnet",
+          "topics": [
+            "alexnet",
+            "algorithm",
+            "cnn",
+            "machine-learning",
+            "paddlepaddle",
+            "paddlepaddle-tensorflow",
+            "tensorflow"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "cvjena/cnn-models",
+          "desc": "ImageNet pre-trained models with batch normalization for the Caffe framework",
+          "stars": 363,
+          "forks": 163,
+          "license": "BSD-2-Clause",
+          "url": "https://github.com/cvjena/cnn-models",
+          "updated": "2026-11-11T09:58:39Z",
+          "keyword": "alexnet",
+          "topics": [
+            "alexnet",
+            "batch-normalization",
+            "caffe",
+            "caffe-framework",
+            "cnn-model",
+            "fine-tune",
+            "fine-tuning-cnns",
+            "ilsvrc",
+            "imagenet",
+            "pre-trained",
+            "pretrained-models",
+            "resnet",
+            "resnet-10",
+            "resnet-50",
+            "resnet-preact",
+            "very-deep-cnn",
+            "vgg",
+            "vgg16",
+            "vgg19",
+            "vggnet"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "gpleiss/efficient_densenet_pytorch",
+          "desc": "A memory-efficient implementation of DenseNets",
+          "stars": 1533,
+          "forks": 319,
+          "license": "MIT",
+          "url": "https://github.com/gpleiss/efficient_densenet_pytorch",
+          "updated": "2026-12-02T13:16:16Z",
+          "keyword": "densenet-pytorch",
+          "topics": [
+            "deep-learning",
+            "densenet",
+            "pytorch"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "bamos/densenet.pytorch",
+          "desc": "A PyTorch implementation of DenseNet.",
+          "stars": 840,
+          "forks": 181,
+          "license": "Apache-2.0",
+          "url": "https://github.com/bamos/densenet.pytorch",
+          "updated": "2026-09-07T15:46:14Z",
+          "keyword": "densenet-pytorch",
+          "topics": [
+            "deep-learning",
+            "densenet",
+            "pytorch"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "IvanDrokin/torch-conv-kan",
+          "desc": "This project is dedicated to the implementation and research of Kolmogorov-Arnold convolutional networks. The repository includes implementations of 1D, 2D, and 3D convolutions with different kernels, ResNet-like and DenseNet-like models, training code based on accelerate/PyTorch, as well as scripts for experiments with CIFAR-10 and Tiny ImageNet.",
+          "stars": 533,
+          "forks": 44,
+          "license": "MIT",
+          "url": "https://github.com/IvanDrokin/torch-conv-kan",
+          "updated": "2026-12-04T14:17:03Z",
+          "keyword": "densenet-pytorch",
+          "topics": [
+            "computer-vision",
+            "convolutional-neural-networks",
+            "kolmogorov-arnold-networks"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "andreasveit/densenet-pytorch",
+          "desc": "A PyTorch Implementation for Densely Connected Convolutional Networks (DenseNets)",
+          "stars": 487,
+          "forks": 141,
+          "license": "BSD-3-Clause",
+          "url": "https://github.com/andreasveit/densenet-pytorch",
+          "updated": "2026-11-06T14:55:13Z",
+          "keyword": "densenet-pytorch",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "fla-org/flash-linear-attention",
+          "desc": "🚀 Efficient implementations for emerging model architectures",
+          "stars": 6134,
+          "forks": 868,
+          "license": "MIT",
+          "url": "https://github.com/fla-org/flash-linear-attention",
+          "updated": "2026-12-11T12:41:43Z",
+          "keyword": "model-architecture",
+          "topics": [
+            "large-language-models",
+            "machine-learning-systems",
+            "natural-language-processing",
+            "sequence-modeling"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ffroliva/gflow-cli",
+          "desc": "gflow (gflow-cli) — MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Free, MIT, on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
+          "stars": 2093,
+          "forks": 267,
+          "license": "MIT",
+          "url": "https://github.com/ffroliva/gflow-cli",
+          "updated": "2026-12-11T15:54:56Z",
+          "keyword": "imagen",
+          "topics": [
+            "ai-agents",
+            "claude-code",
+            "cli",
+            "codex",
+            "cursor",
+            "gflow",
+            "google-flow",
+            "imagen",
+            "mcp",
+            "mcp-server",
+            "model-context-protocol",
+            "nano-banana",
+            "python",
+            "veo",
+            "veo-3",
+            "video-generation"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "rgeirhos/Stylized-ImageNet",
+          "desc": "Code to create Stylized-ImageNet, a stylized version of standard ImageNet (ICLR 2019 Oral)",
+          "stars": 529,
+          "forks": 65,
+          "license": "MIT",
+          "url": "https://github.com/rgeirhos/Stylized-ImageNet",
+          "updated": "2026-11-19T21:09:35Z",
+          "keyword": "imagen",
+          "topics": [
+            "computer-vision",
+            "deep-learning",
+            "human-vision",
+            "shape-bias",
+            "style-transfer",
+            "texture-bias"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "tszdanger/CTFKnow",
+          "desc": "Repo for paper *Measuring and Augmenting Large Language Models for Solving Capture-the-Flag Challenges*",
+          "stars": 300,
+          "forks": 32,
+          "license": "MIT",
+          "url": "https://github.com/tszdanger/CTFKnow",
+          "updated": "2026-11-20T08:54:36Z",
+          "keyword": "paper \"solving",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "jacobjinkelly/easy-neural-ode",
+          "desc": "Code for the paper \"Learning Differential Equations that are Easy to Solve\"",
+          "stars": 293,
+          "forks": 29,
+          "license": "MIT",
+          "url": "https://github.com/jacobjinkelly/easy-neural-ode",
+          "updated": "2026-12-06T17:03:47Z",
+          "keyword": "paper \"solving",
+          "topics": [
+            "deep-learning",
+            "deep-neural-networks",
+            "differential-equations",
+            "dynamical-systems",
+            "jax",
+            "machine-learning",
+            "neural-differential-equations",
+            "neural-ode",
+            "numerical-integration",
+            "ode",
+            "ode-solver"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Lei-Kun/DRL-and-graph-neural-network-for-routing-problems",
+          "desc": "This is the official code for the published paper 'Solve routing problems with a residual edge-graph attention neural network'",
+          "stars": 273,
+          "forks": 36,
+          "license": "MIT",
+          "url": "https://github.com/Lei-Kun/DRL-and-graph-neural-network-for-routing-problems",
+          "updated": "2026-12-01T15:02:25Z",
+          "keyword": "paper \"solving",
+          "topics": [
+            "graph-neural-networks",
+            "reinforcement-learning",
+            "tsp-problem",
+            "vrp"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "pretend1111/inko-skill",
+          "desc": "Agent Skill: realistic handwriting with the Inko API — solve & hand-write homework, write on your own notebook paper, phone-photo looks, PDF. For Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode.",
+          "stars": 217,
+          "forks": 13,
+          "license": "MIT",
+          "url": "https://github.com/pretend1111/inko-skill",
+          "updated": "2026-12-10T05:29:28Z",
+          "keyword": "paper \"solving",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "chinese",
+            "claude-code",
+            "codex",
+            "handwriting"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "mingrammer/diagrams",
+          "desc": ":art: Diagram as Code for prototyping cloud system architectures",
+          "stars": 42854,
+          "forks": 2737,
+          "license": "MIT",
+          "url": "https://github.com/mingrammer/diagrams",
+          "updated": "2026-12-11T15:41:26Z",
+          "keyword": "art",
+          "topics": [
+            "architecture",
+            "diagram",
+            "diagram-as-code",
+            "graphviz"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "spotDL/spotify-downloader",
+          "desc": "Download your Spotify playlists and songs along with album art and metadata (from YouTube if a match is found).",
+          "stars": 27128,
+          "forks": 2357,
+          "license": "MIT",
+          "url": "https://github.com/spotDL/spotify-downloader",
+          "updated": "2026-12-11T14:16:35Z",
+          "keyword": "art",
+          "topics": [
+            "download-music",
+            "hacktoberfest",
+            "mp3",
+            "music",
+            "playlists",
+            "python",
+            "song",
+            "song-lyrics",
+            "spotdl",
+            "spotdl-cli",
+            "spotify",
+            "youtube-music"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "PaddlePaddle/PaddleFormers",
+          "desc": "PaddleFormers is an easy-to-use library of pre-trained large language model zoo based on PaddlePaddle.",
+          "stars": 12964,
+          "forks": 2173,
+          "license": "Apache-2.0",
+          "url": "https://github.com/PaddlePaddle/PaddleFormers",
+          "updated": "2026-12-11T00:34:40Z",
+          "keyword": "easy-to-use",
+          "topics": [
+            "model"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "sissbruecker/linkding",
+          "desc": "Self-hosted bookmark manager that is designed be to be minimal, fast, and easy to set up using Docker.",
+          "stars": 11510,
+          "forks": 736,
+          "license": "MIT",
+          "url": "https://github.com/sissbruecker/linkding",
+          "updated": "2026-12-11T09:14:26Z",
+          "keyword": "easy-to-use",
+          "topics": [
+            "bookmark-manager",
+            "bookmark-service",
+            "bookmarks",
+            "self-hosted"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "vinayak-mehta/present",
+          "desc": "A terminal-based presentation tool with colors and effects.",
+          "stars": 4337,
+          "forks": 156,
+          "license": "Apache-2.0",
+          "url": "https://github.com/vinayak-mehta/present",
+          "updated": "2026-11-30T13:53:28Z",
+          "keyword": "terminal-based",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Textualize/frogmouth",
+          "desc": "A Markdown browser for your terminal",
+          "stars": 3331,
+          "forks": 85,
+          "license": "MIT",
+          "url": "https://github.com/Textualize/frogmouth",
+          "updated": "2026-12-10T15:18:02Z",
+          "keyword": "terminal-based",
+          "topics": [
+            "markdown",
+            "markdown-viewer",
+            "python",
+            "terminal-based",
+            "textual",
+            "tui"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "dooit-org/dooit",
+          "desc": "An awesome TUI todo manager",
+          "stars": 2982,
+          "forks": 140,
+          "license": "MIT",
+          "url": "https://github.com/dooit-org/dooit",
+          "updated": "2026-12-10T23:03:11Z",
+          "keyword": "terminal-based",
+          "topics": [
+            "cli",
+            "python3",
+            "rich",
+            "terminal-based",
+            "textual",
+            "todo-app",
+            "todolist",
+            "tui",
+            "unixporn"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "AcademySoftwareFoundation/OpenCue",
+          "desc": "A render management system you can deploy for visual effects and animation productions.",
+          "stars": 1014,
+          "forks": 273,
+          "license": "Apache-2.0",
+          "url": "https://github.com/AcademySoftwareFoundation/OpenCue",
+          "updated": "2026-12-09T15:50:05Z",
+          "keyword": "visual-effects",
+          "topics": [
+            "animation",
+            "fx",
+            "opencue",
+            "openqueue",
+            "render",
+            "render-farm",
+            "rendering",
+            "scheduler",
+            "vfx",
+            "visual-effects"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "rk0neki/OpenKatana",
+          "desc": "Agent-driven video editing with Studio, ComfyUI Apps, CLI and MCP. Turn photos, footage and music into finished edits.",
+          "stars": 104,
+          "forks": 26,
+          "license": "Apache-2.0",
+          "url": "https://github.com/rk0neki/OpenKatana",
+          "updated": "2026-12-09T16:52:42Z",
+          "keyword": "visual-effects",
+          "topics": [
+            "ai-agents",
+            "comfyui",
+            "mcp",
+            "motion-graphics",
+            "open-source",
+            "opensourcehiggsfield",
+            "video-editing",
+            "visual-effects"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "x0rzavi/github-readme-terminal",
+          "desc": "✨ Elevate your GitHub Profile ReadMe with Minimalistic Retro Terminal GIFs 🚀",
+          "stars": 769,
+          "forks": 38,
+          "license": "MIT",
+          "url": "https://github.com/x0rzavi/github-readme-terminal",
+          "updated": "2026-11-28T05:54:36Z",
+          "keyword": "ascii-art-generator",
+          "topics": [
+            "aesthetic",
+            "aesthetics",
+            "ascii",
+            "ascii-art",
+            "ascii-art-generator",
+            "github-profile-readme",
+            "github-readme",
+            "github-readme-generator",
+            "github-readme-stats",
+            "hacktoberfest",
+            "linux",
+            "minimal",
+            "minimalistic",
+            "python",
+            "retro",
+            "shell",
+            "terminal",
+            "unix"
           ],
           "sub_label": "媒体处理",
           "cat_label": "媒体处理"
@@ -353839,5 +354460,5 @@
       ]
     }
   ],
-  "updated": "2026-12-11 06:23:43"
+  "updated": "2026-12-11 16:00:32"
 }
