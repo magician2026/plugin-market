@@ -3,7 +3,7 @@
   "categories": [
     {
       "label": "媒体处理",
-      "count": 4622,
+      "count": 4647,
       "plugins": [
         {
           "name": "transmute-app/transmute",
@@ -95261,6 +95261,445 @@
           "url": "https://github.com/cswry/VOSR",
           "updated": "2026-12-18T02:20:35Z",
           "keyword": "cvpr2026",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "electronicarts/perf-gs",
+          "desc": "Fast. Lean. Cross-vendor. Slang-based 3D Gaussian Splatting (3DGS) training in 10 seconds: extensible & efficient differentiable rendering.",
+          "stars": 402,
+          "forks": 41,
+          "license": "BSD-3-Clause",
+          "url": "https://github.com/electronicarts/perf-gs",
+          "updated": "2026-12-17T14:48:20Z",
+          "keyword": "3dgs-acceleration",
+          "topics": [
+            "3d-gaussian-splatting",
+            "3dgs",
+            "3dgs-acceleration",
+            "computer-vision",
+            "d3d12",
+            "differentiable-rendering",
+            "gaussian-splatting",
+            "radiance-field",
+            "radiance-fields",
+            "slang",
+            "slangpy",
+            "vulkan"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Eyeline-Labs/Vista4D",
+          "desc": "Official code, models, and data for Vista4D: Video Reshooting with 4D Point Clouds (CVPR 2026 Highlight)",
+          "stars": 630,
+          "forks": 47,
+          "license": "Apache-2.0",
+          "url": "https://github.com/Eyeline-Labs/Vista4D",
+          "updated": "2026-12-16T10:21:59Z",
+          "keyword": "2026 highlight",
+          "topics": [
+            "3d-vision",
+            "novel-view-synthesis",
+            "video-generation"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "prs-eth/LitePT",
+          "desc": "[CVPR 2026 Highlight] LitePT: Lighter Yet Stronger Point Transformer",
+          "stars": 473,
+          "forks": 47,
+          "license": "MIT",
+          "url": "https://github.com/prs-eth/LitePT",
+          "updated": "2026-12-18T05:31:03Z",
+          "keyword": "2026 highlight",
+          "topics": [
+            "3d-backbone",
+            "3d-deep-learning",
+            "3d-scene-understanding",
+            "point-cloud"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "nv-tlabs/ardy",
+          "desc": "Official implementation of ARDY: Autoregressive Diffusion with Hybrid Representation for Interactive Human Motion Generation (SIGGRAPH 2026).",
+          "stars": 1180,
+          "forks": 142,
+          "license": "Apache-2.0",
+          "url": "https://github.com/nv-tlabs/ardy",
+          "updated": "2026-12-18T02:17:04Z",
+          "keyword": "2026 official",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "thu-ml/Causal-Forcing",
+          "desc": "[ICML 2026] Official codebase for \"Causal Forcing: Autoregressive Diffusion Distillation Done Right for High-Quality Real-Time Interactive Video Generation\" & Causal Forcing++",
+          "stars": 1049,
+          "forks": 67,
+          "license": "Apache-2.0",
+          "url": "https://github.com/thu-ml/Causal-Forcing",
+          "updated": "2026-12-18T01:45:41Z",
+          "keyword": "2026 official",
+          "topics": [
+            "auto-regressive-diffusion-model",
+            "autoregressive-models",
+            "consistency-models",
+            "diffusion",
+            "diffusion-models",
+            "distillation",
+            "few-step-generation",
+            "generative-ai",
+            "text-to-video",
+            "text-to-video-generation",
+            "video-diffusion-model",
+            "video-generation",
+            "wan-video",
+            "wan2",
+            "wan21",
+            "world-model",
+            "world-models"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "tian-minghui/openai-style-api",
+          "desc": "支持将openai、claude、azure openai, gemini,kimi, 智谱AI,通义千问,讯飞星火API等模型服务方的调用转为openai方式调用。屏蔽不同大模型API的差异，统一用openai api标准格式使用大模型(Shield the differences between different large model APIs and use large models in a unified openai API standard format)",
+          "stars": 418,
+          "forks": 65,
+          "license": "MIT",
+          "url": "https://github.com/tian-minghui/openai-style-api",
+          "updated": "2026-12-16T02:49:42Z",
+          "keyword": "unified style",
+          "topics": [
+            "azure",
+            "claude",
+            "gemini",
+            "gpt",
+            "kimi",
+            "open-ai",
+            "openai-api",
+            "qwen",
+            "xunfei-spark",
+            "zhipuai"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "MooreThreads/Moore-AnimateAnyone",
+          "desc": "Character Animation (AnimateAnyone, Face Reenactment)",
+          "stars": 3521,
+          "forks": 296,
+          "license": "Apache-2.0",
+          "url": "https://github.com/MooreThreads/Moore-AnimateAnyone",
+          "updated": "2026-12-17T10:25:41Z",
+          "keyword": "character-animation",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "zai-org/SCAIL-Pose",
+          "desc": "Pose Extraction & Rendering for SCAIL: Towards Studio-Grade Character Animation via In-Context Learning of 3D-Consistent Pose Representations",
+          "stars": 232,
+          "forks": 17,
+          "license": "Apache-2.0",
+          "url": "https://github.com/zai-org/SCAIL-Pose",
+          "updated": "2026-12-16T23:30:03Z",
+          "keyword": "video2video",
+          "topics": [
+            "character-animation",
+            "video-generation",
+            "video2video"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "autonomousvision/transfuser",
+          "desc": "[PAMI'23] TransFuser: Imitation with Transformer-Based Sensor Fusion for Autonomous Driving; [CVPR'21] Multi-Modal Fusion Transformer for End-to-End Autonomous Driving",
+          "stars": 1620,
+          "forks": 247,
+          "license": "MIT",
+          "url": "https://github.com/autonomousvision/transfuser",
+          "updated": "2026-12-15T09:25:27Z",
+          "keyword": "end-to-end-autonomous-driving",
+          "topics": [
+            "autonomous-driving",
+            "imitation-learning",
+            "sensor-fusion",
+            "transformers"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "hustvl/DiffusionDrive",
+          "desc": "[CVPR 2025 Highlight] Truncated Diffusion Model for Real-Time End-to-End Autonomous Driving",
+          "stars": 1557,
+          "forks": 159,
+          "license": "MIT",
+          "url": "https://github.com/hustvl/DiffusionDrive",
+          "updated": "2026-12-16T11:37:21Z",
+          "keyword": "end-to-end-autonomous-driving",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "open-gigaai/giga-brain-0",
+          "desc": "GigaBrain-0: A World Model-Powered Vision-Language-Action Model",
+          "stars": 2680,
+          "forks": 209,
+          "license": "Apache-2.0",
+          "url": "https://github.com/open-gigaai/giga-brain-0",
+          "updated": "2026-12-18T07:17:16Z",
+          "keyword": "vision-language-action-model",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "showlab/ShowUI",
+          "desc": "[CVPR 2025] Open-source, End-to-end, Vision-Language-Action model for GUI Agent & Computer Use.",
+          "stars": 1939,
+          "forks": 144,
+          "license": "Apache-2.0",
+          "url": "https://github.com/showlab/ShowUI",
+          "updated": "2026-12-16T09:59:32Z",
+          "keyword": "vision-language-action-model",
+          "topics": [
+            "agent",
+            "computer-use",
+            "gui-agent",
+            "vision-language-action",
+            "vision-language-model"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "thu-ml/Motus",
+          "desc": "Official code of Motus: A Unified Latent Action World Model",
+          "stars": 1323,
+          "forks": 82,
+          "license": "Apache-2.0",
+          "url": "https://github.com/thu-ml/Motus",
+          "updated": "2026-12-17T12:56:04Z",
+          "keyword": "vision-language-action-model",
+          "topics": [
+            "diffusion-model",
+            "robotic-manipulation",
+            "robotics",
+            "unidiffuser",
+            "video-generation",
+            "vision-language-action-model",
+            "world-model"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "antgroup/echomimic_v3",
+          "desc": "[AAAI 2026] EchoMimicV3: 1.3B Parameters are All You Need for Unified Multi-Modal and Multi-Task Human Animation",
+          "stars": 1163,
+          "forks": 140,
+          "license": "Apache-2.0",
+          "url": "https://github.com/antgroup/echomimic_v3",
+          "updated": "2026-12-18T03:50:51Z",
+          "keyword": "aaai 2026",
+          "topics": [
+            "audio-driven-body-animation",
+            "audio-driven-portrait-animations",
+            "human-animation",
+            "video-generation"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "FoundationVision/FlashVideo",
+          "desc": "[AAAI-2026]FlashVideo: Flowing Fidelity to Detail for Efficient High-Resolution Video Generation",
+          "stars": 488,
+          "forks": 31,
+          "license": "Apache-2.0",
+          "url": "https://github.com/FoundationVision/FlashVideo",
+          "updated": "2026-10-23T08:39:26Z",
+          "keyword": "aaai 2026",
+          "topics": [
+            "diffusion-models",
+            "efficient-generative-model",
+            "generative-models",
+            "text-to-video",
+            "video-generation"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "zai-org/VisionReward",
+          "desc": "[AAAI 2026] VisionReward: Fine-Grained Multi-Dimensional Human Preference Learning for Image and Video Generation",
+          "stars": 430,
+          "forks": 16,
+          "license": "Apache-2.0",
+          "url": "https://github.com/zai-org/VisionReward",
+          "updated": "2026-12-16T23:29:46Z",
+          "keyword": "aaai 2026",
+          "topics": [
+            "diffusion",
+            "preference",
+            "rlhf"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "lhwcv/mlsd_pytorch",
+          "desc": "Pytorch implementation of \"M-LSD: Towards Light-weight and Real-time Line Segment Detection\"",
+          "stars": 237,
+          "forks": 41,
+          "license": "Apache-2.0",
+          "url": "https://github.com/lhwcv/mlsd_pytorch",
+          "updated": "2026-12-16T12:17:02Z",
+          "keyword": "implementation \"m-lsd",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "kprokofi/light-weight-face-anti-spoofing",
+          "desc": "towards the solving spoofing problem",
+          "stars": 193,
+          "forks": 46,
+          "license": "MIT",
+          "url": "https://github.com/kprokofi/light-weight-face-anti-spoofing",
+          "updated": "2026-11-26T01:36:38Z",
+          "keyword": "towards light-weight",
+          "topics": [
+            "anti-spoofing",
+            "casia",
+            "celeba-spoof-dataset",
+            "face-anti-spoofing",
+            "lcc-fasd"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "hunto/LightViT",
+          "desc": "Official implementation for paper \"LightViT: Towards Light-Weight Convolution-Free Vision Transformers\"",
+          "stars": 144,
+          "forks": 10,
+          "license": "Apache-2.0",
+          "url": "https://github.com/hunto/LightViT",
+          "updated": "2026-11-07T09:19:19Z",
+          "keyword": "towards light-weight",
+          "topics": [
+            "backbone",
+            "imagenet",
+            "lightvit",
+            "vit"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ShuCvlab/DiffMOT",
+          "desc": "code for CVPR2024 paper: DiffMOT: A Real-time Diffusion-based Multiple Object Tracker with Non-linear Prediction",
+          "stars": 448,
+          "forks": 53,
+          "license": "MIT",
+          "url": "https://github.com/ShuCvlab/DiffMOT",
+          "updated": "2026-12-11T18:37:33Z",
+          "keyword": "real-time diffusion-based",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "zkf1997/DART",
+          "desc": "Code release for the paper \"DartControl: A Diffusion-Based Autoregressive Motion Model for Real-Time Text-Driven Motion Control\"",
+          "stars": 277,
+          "forks": 26,
+          "license": "Apache-2.0",
+          "url": "https://github.com/zkf1997/DART",
+          "updated": "2026-12-16T07:26:10Z",
+          "keyword": "real-time diffusion-based",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "JeremyCJM/DiffSHEG",
+          "desc": "[CVPR'24] DiffSHEG: A Diffusion-Based Approach for Real-Time Speech-driven Holistic 3D Expression and Gesture Generation",
+          "stars": 210,
+          "forks": 15,
+          "license": "BSD-3-Clause",
+          "url": "https://github.com/JeremyCJM/DiffSHEG",
+          "updated": "2026-12-03T22:20:09Z",
+          "keyword": "real-time diffusion-based",
+          "topics": [
+            "cvpr24",
+            "diffusion-models",
+            "expression-generation",
+            "gesture-generation"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "cp-cp/LiveEdit",
+          "desc": "[ECCV 2026] LiveEdit: Towards Real-Time Diffusion-Based Streaming Video Editing",
+          "stars": 206,
+          "forks": 20,
+          "license": "Apache-2.0",
+          "url": "https://github.com/cp-cp/LiveEdit",
+          "updated": "2026-12-17T02:11:03Z",
+          "keyword": "diffusion-based streaming",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "streamlink/streamlink",
+          "desc": "Streamlink is a CLI utility which pipes video streams from various services into a video player",
+          "stars": 12049,
+          "forks": 1223,
+          "license": "BSD-2-Clause",
+          "url": "https://github.com/streamlink/streamlink",
+          "updated": "2026-12-18T09:12:27Z",
+          "keyword": "streaming video",
+          "topics": [
+            "cli",
+            "livestream",
+            "python",
+            "streaming",
+            "streaming-services",
+            "streamlink",
+            "twitch",
+            "vlc"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "chrippa/livestreamer",
+          "desc": "Command-line utility that extracts streams from various services and pipes them into a video player of choice. No longer maintained, use streamlink or youtube-dl instead.",
+          "stars": 3851,
+          "forks": 561,
+          "license": "BSD-2-Clause",
+          "url": "https://github.com/chrippa/livestreamer",
+          "updated": "2026-12-16T23:24:10Z",
+          "keyword": "streaming video",
           "topics": [],
           "sub_label": "媒体处理",
           "cat_label": "媒体处理"
@@ -375681,5 +376120,5 @@
       ]
     }
   ],
-  "updated": "2026-12-18 06:08:11"
+  "updated": "2026-12-18 11:05:59"
 }
