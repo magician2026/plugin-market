@@ -3,7 +3,7 @@
   "categories": [
     {
       "label": "媒体处理",
-      "count": 5332,
+      "count": 5357,
       "plugins": [
         {
           "name": "transmute-app/transmute",
@@ -110041,6 +110041,527 @@
           "updated": "2026-12-23T07:54:23Z",
           "keyword": "post-training diffusion",
           "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ethanhe42/channel-pruning",
+          "desc": "Channel Pruning for Accelerating Very Deep Neural Networks (ICCV'17)",
+          "stars": 1087,
+          "forks": 306,
+          "license": "MIT",
+          "url": "https://github.com/ethanhe42/channel-pruning",
+          "updated": "2026-11-19T20:36:09Z",
+          "keyword": "acceleration deeply",
+          "topics": [
+            "acceleration",
+            "channel-pruning",
+            "deep-neural-networks",
+            "image-classification",
+            "image-recognition",
+            "model-compression",
+            "object-detection"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "E1eveNn/xshinnosuke",
+          "desc": "Deep learning framework realized by Numpy purely,  supports for both Dynamic Graph and Static Graph with GPU acceleration",
+          "stars": 250,
+          "forks": 36,
+          "license": "MIT",
+          "url": "https://github.com/E1eveNn/xshinnosuke",
+          "updated": "2026-07-09T09:42:13Z",
+          "keyword": "acceleration deeply",
+          "topics": [
+            "cupy",
+            "deeplearning",
+            "keras-style",
+            "numpy",
+            "pytorch-style"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "carpedm20/NAF-tensorflow",
+          "desc": "\"Continuous Deep Q-Learning with Model-based Acceleration\" in TensorFlow",
+          "stars": 192,
+          "forks": 59,
+          "license": "MIT",
+          "url": "https://github.com/carpedm20/NAF-tensorflow",
+          "updated": "2026-04-24T17:21:01Z",
+          "keyword": "acceleration deeply",
+          "topics": [
+            "continuous-rl",
+            "deep-learning",
+            "deep-reinforcement-learning",
+            "gym",
+            "reinforcement-learning",
+            "tensorflow"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Haochen-Wang409/U2PL",
+          "desc": "[CVPR'22 & IJCV'24] Semi-Supervised Semantic Segmentation Using Unreliable Pseudo-Labels & Using Unreliable Pseudo-Labels for Label-Efficient Semantic Segmentation",
+          "stars": 478,
+          "forks": 61,
+          "license": "Apache-2.0",
+          "url": "https://github.com/Haochen-Wang409/U2PL",
+          "updated": "2026-10-11T12:32:38Z",
+          "keyword": "label-efficient semantic",
+          "topics": [
+            "cityscapes",
+            "computer-vision",
+            "contrastive-learning",
+            "cvpr2022",
+            "deep-learning",
+            "mechine-learning",
+            "pascal-voc",
+            "pytorch",
+            "semantic-segmentation",
+            "semi-supervised-learning"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "wgcban/ddpm-cd",
+          "desc": "Remote Sensing Change Detection using Denoising Diffusion Probabilistic Models",
+          "stars": 351,
+          "forks": 34,
+          "license": "MIT",
+          "url": "https://github.com/wgcban/ddpm-cd",
+          "updated": "2026-09-27T10:01:21Z",
+          "keyword": "segmentation diffusion",
+          "topics": [
+            "change-detection",
+            "climate-change",
+            "diffusion-models",
+            "remote-sensing",
+            "segmentation"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "OpenMOSS/VLABench",
+          "desc": "A large-scale benchmark for evaluating vision-language-action models, embodied agents, and vision-language models",
+          "stars": 482,
+          "forks": 46,
+          "license": "MIT",
+          "url": "https://github.com/OpenMOSS/VLABench",
+          "updated": "2026-12-11T13:36:27Z",
+          "keyword": "large-scale-vision-models",
+          "topics": [
+            "embodied",
+            "foundation-models",
+            "robotics"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "nolabs-ai/deepfabric",
+          "desc": "Generate High-Quality Synthetics, Train, Measure, and Evaluate in a Single Pipeline",
+          "stars": 904,
+          "forks": 85,
+          "license": "Apache-2.0",
+          "url": "https://github.com/nolabs-ai/deepfabric",
+          "updated": "2026-12-19T09:09:18Z",
+          "keyword": "train high-quality",
+          "topics": [
+            "agents",
+            "ai",
+            "data-science",
+            "dataset",
+            "distillation",
+            "evaluation",
+            "fine-tuning",
+            "huggingface",
+            "huggingface-datasets",
+            "machine-learning",
+            "open",
+            "open-source",
+            "python",
+            "source",
+            "synthetic",
+            "synthetic-data",
+            "unsloth"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "FlashML-org/FreeToken",
+          "desc": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
+          "stars": 18143,
+          "forks": 1797,
+          "license": "Apache-2.0",
+          "url": "https://github.com/FlashML-org/FreeToken",
+          "updated": "2026-12-24T03:55:23Z",
+          "keyword": "efficient inference",
+          "topics": [
+            "deepseek-v4",
+            "edge",
+            "glm",
+            "inference",
+            "minimax",
+            "moe",
+            "qwen",
+            "transformer"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Alpha-VLLM/Lumina-T2X",
+          "desc": "Lumina-T2X is a unified framework for Text to Any Modality Generation",
+          "stars": 2246,
+          "forks": 98,
+          "license": "MIT",
+          "url": "https://github.com/Alpha-VLLM/Lumina-T2X",
+          "updated": "2026-12-23T16:00:22Z",
+          "keyword": "framework diffusion",
+          "topics": [
+            "aigc",
+            "diffusion",
+            "diffusion-model",
+            "diffusion-models",
+            "diffusion-transformer",
+            "generation-models",
+            "transformer",
+            "transformers"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "verl-project/verl-omni",
+          "desc": "Multimodal RL training framework for diffusion & omni models",
+          "stars": 1847,
+          "forks": 424,
+          "license": "Apache-2.0",
+          "url": "https://github.com/verl-project/verl-omni",
+          "updated": "2026-12-24T05:12:08Z",
+          "keyword": "framework diffusion",
+          "topics": [
+            "diffusion-models",
+            "flow-matching",
+            "grpo",
+            "minimax-h3",
+            "multimodal",
+            "qwen",
+            "reinforcement-learning",
+            "rlhf",
+            "vllm"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Gen-Verse/MMaDA",
+          "desc": "MMaDA - Open-Sourced Multimodal Large Diffusion Language Models (dLLMs with block diffusion, mixed-CoT, unified RL)",
+          "stars": 1678,
+          "forks": 89,
+          "license": "MIT",
+          "url": "https://github.com/Gen-Verse/MMaDA",
+          "updated": "2026-12-22T22:40:28Z",
+          "keyword": "diffusion language",
+          "topics": [
+            "diffusion-models",
+            "llm-reasoning",
+            "unified-multimodal-understanding-and-generation"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "tusen-ai/simpledet",
+          "desc": "A Simple and Versatile Framework for Object Detection and Instance Recognition",
+          "stars": 3085,
+          "forks": 481,
+          "license": "Apache-2.0",
+          "url": "https://github.com/tusen-ai/simpledet",
+          "updated": "2026-12-21T11:11:59Z",
+          "keyword": "versatile framework",
+          "topics": [
+            "instance-segmentation",
+            "mxnet",
+            "object-detection"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "facebookresearch/matrix",
+          "desc": "Matrix (Multi-Agent daTa geneRation Infra and eXperimentation framework) is a versatile engine for multi-agent conversational data generation.",
+          "stars": 291,
+          "forks": 46,
+          "license": "MIT",
+          "url": "https://github.com/facebookresearch/matrix",
+          "updated": "2026-12-05T00:21:27Z",
+          "keyword": "versatile framework",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "houyuanchen111/UniVidX",
+          "desc": "[SIGGRAPH 2026 / TOG] Official code of the paper \"UniVidX: A Unified Multimodal Framework for Versatile Video Generation via Diffusion Priors\".",
+          "stars": 261,
+          "forks": 12,
+          "license": "Apache-2.0",
+          "url": "https://github.com/houyuanchen111/UniVidX",
+          "updated": "2026-12-08T05:32:36Z",
+          "keyword": "versatile framework",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "SakanaAI/self-adaptive-llms",
+          "desc": "A Self-adaptation Framework🐙 that adapts LLMs for unseen tasks in real-time!",
+          "stars": 1230,
+          "forks": 143,
+          "license": "Apache-2.0",
+          "url": "https://github.com/SakanaAI/self-adaptive-llms",
+          "updated": "2026-12-17T07:09:02Z",
+          "keyword": "framework adapting",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ZJU-LLMs/Agent-Kernel",
+          "desc": "A MicroKernel Multi-Agents System Framework for Adaptive Social Simulation Powered by LLMs",
+          "stars": 597,
+          "forks": 61,
+          "license": "Apache-2.0",
+          "url": "https://github.com/ZJU-LLMs/Agent-Kernel",
+          "updated": "2026-12-21T07:22:18Z",
+          "keyword": "framework adapting",
+          "topics": [
+            "artificial-intelligence",
+            "large-language-models",
+            "multi-agent-systems",
+            "social-simulation"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "opendilab/SmartRefine",
+          "desc": "[CVPR 2024] SmartRefine: A Scenario-Adaptive Refinement Framework for Efficient Motion Prediction",
+          "stars": 176,
+          "forks": 11,
+          "license": "Apache-2.0",
+          "url": "https://github.com/opendilab/SmartRefine",
+          "updated": "2026-09-20T08:28:31Z",
+          "keyword": "framework adapting",
+          "topics": [
+            "autonomous-driving",
+            "motion-prediction",
+            "trajectory-prediction"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "chatsci/Aeiva",
+          "desc": "A general AI agent framework that can be adapted to various tasks and environments.",
+          "stars": 158,
+          "forks": 26,
+          "license": "Apache-2.0",
+          "url": "https://github.com/chatsci/Aeiva",
+          "updated": "2026-11-18T09:49:26Z",
+          "keyword": "framework adapting",
+          "topics": [
+            "agent",
+            "ai",
+            "ai4science",
+            "computer-usage",
+            "computer-use",
+            "large-languge-models",
+            "llm",
+            "memory",
+            "multi-agent-system",
+            "multimodal",
+            "self-evolving-systems",
+            "world-model"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "taehoonlee/tensornets",
+          "desc": "High level network definitions with pre-trained weights in TensorFlow",
+          "stars": 993,
+          "forks": 177,
+          "license": "MIT",
+          "url": "https://github.com/taehoonlee/tensornets",
+          "updated": "2026-12-16T15:17:39Z",
+          "keyword": "inception",
+          "topics": [
+            "deep-learning",
+            "densenet",
+            "efficientnet",
+            "faster-rcnn",
+            "inception",
+            "mobilenet",
+            "mobilenetv2",
+            "mobilenetv3",
+            "model",
+            "nasnet",
+            "object-detection",
+            "pnasnet",
+            "resnet",
+            "squeezenet",
+            "tensorflow",
+            "vgg",
+            "yolo",
+            "yolov2",
+            "yolov3",
+            "zoo"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "rwightman/gen-efficientnet-pytorch",
+          "desc": "Pretrained EfficientNet, EfficientNet-Lite, MixNet, MobileNetV3 / V2, MNASNet A1 and B1, FBNet, Single-Path NAS",
+          "stars": 1575,
+          "forks": 213,
+          "license": "Apache-2.0",
+          "url": "https://github.com/rwightman/gen-efficientnet-pytorch",
+          "updated": "2026-12-12T03:56:08Z",
+          "keyword": "efficientnet-pytorch",
+          "topics": [
+            "caffe2",
+            "efficientnet",
+            "fbnet",
+            "mnasnet",
+            "mobilenetv3",
+            "onnx",
+            "pretrained-models",
+            "pytorch"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "d-li14/efficientnetv2.pytorch",
+          "desc": "PyTorch implementation of EfficientNetV2 family",
+          "stars": 484,
+          "forks": 95,
+          "license": "MIT",
+          "url": "https://github.com/d-li14/efficientnetv2.pytorch",
+          "updated": "2026-12-21T01:28:58Z",
+          "keyword": "efficientnet-pytorch",
+          "topics": [
+            "efficientnet",
+            "efficientnetv2",
+            "icml2021",
+            "imagenet",
+            "pytorch-implementation"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "sml2h3/captcha_trainer_pytorch",
+          "desc": "基于MobileNetV2/EfficientNet-b0/... + LSTM + CTC的不定长图像识别训练pytorch框架",
+          "stars": 202,
+          "forks": 51,
+          "license": "Apache-2.0",
+          "url": "https://github.com/sml2h3/captcha_trainer_pytorch",
+          "updated": "2026-05-08T10:07:07Z",
+          "keyword": "efficientnet-pytorch",
+          "topics": [
+            "classfication",
+            "efficientnet",
+            "mobilenetv2",
+            "pytorch"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "qubvel/efficientnet",
+          "desc": "Implementation of EfficientNet model. Keras and TensorFlow Keras.",
+          "stars": 2103,
+          "forks": 451,
+          "license": "Apache-2.0",
+          "url": "https://github.com/qubvel/efficientnet",
+          "updated": "2026-11-19T21:24:57Z",
+          "keyword": "implementation efficientnet",
+          "topics": [
+            "classification",
+            "deep-learning",
+            "efficient",
+            "efficientnet",
+            "image-classification",
+            "imagenet",
+            "mobilenet",
+            "nasnetmobile",
+            "pretrained-models"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "signatrix/efficientdet",
+          "desc": "(Pretrained weights provided) EfficientDet: Scalable and Efficient Object Detection implementation by Signatrix GmbH",
+          "stars": 620,
+          "forks": 151,
+          "license": "MIT",
+          "url": "https://github.com/signatrix/efficientdet",
+          "updated": "2026-12-20T18:55:09Z",
+          "keyword": "implementation efficientnet",
+          "topics": [
+            "coco-dataset",
+            "deep-learning",
+            "efficientdet",
+            "efficientnet",
+            "neural-network",
+            "object-detection",
+            "pytorch"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "calmiLovesAI/Basic_CNNs_TensorFlow2",
+          "desc": "A tensorflow2 implementation of some basic CNNs(MobileNetV1/V2/V3, EfficientNet, ResNeXt, InceptionV4, InceptionResNetV1/V2, SENet, SqueezeNet, DenseNet, ShuffleNetV2, ResNet).",
+          "stars": 530,
+          "forks": 173,
+          "license": "MIT",
+          "url": "https://github.com/calmiLovesAI/Basic_CNNs_TensorFlow2",
+          "updated": "2026-11-21T11:49:37Z",
+          "keyword": "implementation efficientnet",
+          "topics": [
+            "densenet",
+            "efficientnet",
+            "image-classification",
+            "image-recognition",
+            "inception-resnet-v2",
+            "inception-v4",
+            "mobilenet-v1",
+            "mobilenet-v2",
+            "mobilenet-v3",
+            "regnet",
+            "resnet",
+            "resnext",
+            "senet",
+            "seresnet",
+            "shufflenet-v2",
+            "squeezenet",
+            "tensorflow",
+            "tensorflow2"
+          ],
           "sub_label": "媒体处理",
           "cat_label": "媒体处理"
         }
@@ -390460,5 +390981,5 @@
       ]
     }
   ],
-  "updated": "2026-12-23 19:27:07"
+  "updated": "2026-12-24 06:58:56"
 }
