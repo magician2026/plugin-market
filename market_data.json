@@ -3,7 +3,7 @@
   "categories": [
     {
       "label": "媒体处理",
-      "count": 5401,
+      "count": 5431,
       "plugins": [
         {
           "name": "transmute-app/transmute",
@@ -111410,6 +111410,563 @@
             "prompt-engineering",
             "study-planner"
           ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Newuxtreme/watch-video-skill",
+          "desc": "A Claude skill that teaches your AI to watch videos. Use it to learn, absorb, copy, or give visual feedback like you would to a real person.",
+          "stars": 134,
+          "forks": 13,
+          "license": "MIT",
+          "url": "https://github.com/Newuxtreme/watch-video-skill",
+          "updated": "2026-12-22T21:12:35Z",
+          "keyword": "teaches real",
+          "topics": [
+            "anthropic",
+            "claude",
+            "claude-agent-sdk",
+            "claude-code",
+            "claude-desktop",
+            "claude-skills",
+            "ffmpeg",
+            "python",
+            "skill",
+            "video",
+            "video-analysis",
+            "video-transcription",
+            "whisper",
+            "youtube",
+            "yt-dlp"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "microsoft/ORBIT-Dataset",
+          "desc": "The ORBIT dataset is a collection of videos of objects in clean and cluttered scenes recorded by people who are blind/low-vision on a mobile phone. The dataset is presented with a teachable object recognition benchmark task which aims to drive few-shot learning on challenging real-world data.",
+          "stars": 114,
+          "forks": 23,
+          "license": "MIT",
+          "url": "https://github.com/microsoft/ORBIT-Dataset",
+          "updated": "2026-10-03T21:23:05Z",
+          "keyword": "teaches real",
+          "topics": [
+            "benchmark",
+            "classification",
+            "computer-vision",
+            "dataset",
+            "few-shot-learning",
+            "machine-learning",
+            "meta-learning",
+            "microsoft",
+            "object-recognition",
+            "video"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "adambielski/siamese-triplet",
+          "desc": "Siamese and triplet networks with online pair/triplet mining in PyTorch",
+          "stars": 3174,
+          "forks": 626,
+          "license": "BSD-3-Clause",
+          "url": "https://github.com/adambielski/siamese-triplet",
+          "updated": "2026-12-17T09:57:50Z",
+          "keyword": "siamese-network",
+          "topics": [
+            "contrastive-loss",
+            "deep-learning",
+            "embedding",
+            "learning-embeddings",
+            "machine-learning",
+            "pytorch",
+            "siamese-network",
+            "triplet-loss",
+            "triplet-network"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "foolwood/DaSiamRPN",
+          "desc": "[ECCV2018] Distractor-aware Siamese Networks for Visual Object Tracking",
+          "stars": 1303,
+          "forks": 360,
+          "license": "MIT",
+          "url": "https://github.com/foolwood/DaSiamRPN",
+          "updated": "2026-12-19T19:41:26Z",
+          "keyword": "siamese-network",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "researchmm/SiamDW",
+          "desc": "[CVPR'19 Oral] Deeper and Wider Siamese Networks for Real-Time Visual Tracking",
+          "stars": 761,
+          "forks": 175,
+          "license": "MIT",
+          "url": "https://github.com/researchmm/SiamDW",
+          "updated": "2026-10-14T08:00:13Z",
+          "keyword": "siamese-network",
+          "topics": [
+            "tracking"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "galilai-group/stable-worldmodel",
+          "desc": "A platform for reproducible world model research and evaluation",
+          "stars": 2358,
+          "forks": 308,
+          "license": "MIT",
+          "url": "https://github.com/galilai-group/stable-worldmodel",
+          "updated": "2026-12-23T18:39:24Z",
+          "keyword": "research platform",
+          "topics": [
+            "deep-learning",
+            "jepa",
+            "model-predictive-control",
+            "pytorch",
+            "world-model"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "langflow-ai/openrag",
+          "desc": "OpenRAG is a comprehensive, single package Retrieval-Augmented Generation platform built on Langflow, Docling, and Opensearch.",
+          "stars": 4740,
+          "forks": 530,
+          "license": "Apache-2.0",
+          "url": "https://github.com/langflow-ai/openrag",
+          "updated": "2026-12-24T14:32:59Z",
+          "keyword": "platform single",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "apache/ossie",
+          "desc": "Apache Ossie, industry wide specification effort to standardize how we exchange semantic metadata across analytics, AI and BI platforms, providing a vendor neutral, single source of truth for semantic data",
+          "stars": 3044,
+          "forks": 424,
+          "license": "Apache-2.0",
+          "url": "https://github.com/apache/ossie",
+          "updated": "2026-12-24T14:31:14Z",
+          "keyword": "platform single",
+          "topics": [
+            "metadata",
+            "semantic"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "smittix/intercept",
+          "desc": "iNTERCEPT, a free and open-source platform that unites the best signal intelligence tools into a single, accessible interface.",
+          "stars": 2525,
+          "forks": 370,
+          "license": "Apache-2.0",
+          "url": "https://github.com/smittix/intercept",
+          "updated": "2026-12-24T14:09:03Z",
+          "keyword": "platform single",
+          "topics": [
+            "counter",
+            "intelligence",
+            "rtlsdr",
+            "signal",
+            "surveillance",
+            "tscm"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ucbdrive/3d-vehicle-tracking",
+          "desc": "Official implementation of Joint Monocular 3D Vehicle Detection and Tracking (ICCV 2019)",
+          "stars": 688,
+          "forks": 128,
+          "license": "BSD-3-Clause",
+          "url": "https://github.com/ucbdrive/3d-vehicle-tracking",
+          "updated": "2026-10-22T11:20:51Z",
+          "keyword": "joint-detection-and-tracking",
+          "topics": [
+            "3d-estimation",
+            "3d-tracking",
+            "iccv2019",
+            "monocular-3d-detection",
+            "monocular-vehicle-tracking"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Kemo-Huang/JMODT",
+          "desc": "Joint Multi-Object Detection and Tracking with Camera-LiDAR Fusion for Autonomous Driving",
+          "stars": 113,
+          "forks": 28,
+          "license": "MIT",
+          "url": "https://github.com/Kemo-Huang/JMODT",
+          "updated": "2026-12-09T09:58:30Z",
+          "keyword": "joint-detection-and-tracking",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "xiaomi-mlab/Orion",
+          "desc": "[ICCV 2025] Official code of \"ORION: A Holistic End-to-End Autonomous Driving Framework by Vision-Language Instructed Action Generation\"",
+          "stars": 680,
+          "forks": 75,
+          "license": "Apache-2.0",
+          "url": "https://github.com/xiaomi-mlab/Orion",
+          "updated": "2026-12-19T22:54:32Z",
+          "keyword": "autonomous-driving-framework",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "xiaomi-research/recogdrive",
+          "desc": "[ICLR 2026] ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving",
+          "stars": 648,
+          "forks": 77,
+          "license": "Apache-2.0",
+          "url": "https://github.com/xiaomi-research/recogdrive",
+          "updated": "2026-12-21T11:55:09Z",
+          "keyword": "autonomous-driving-framework",
+          "topics": [
+            "autonomous-driving",
+            "diffusion-policy",
+            "end-to-end-a",
+            "navsim",
+            "reinforcement-learning",
+            "vision-language-action",
+            "vision-language-models"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "OpenDriveLab/ST-P3",
+          "desc": "[ECCV 2022] ST-P3, an end-to-end vision-based autonomous driving framework via spatial-temporal feature learning.",
+          "stars": 446,
+          "forks": 50,
+          "license": "Apache-2.0",
+          "url": "https://github.com/OpenDriveLab/ST-P3",
+          "updated": "2026-12-19T22:54:26Z",
+          "keyword": "autonomous-driving-framework",
+          "topics": [
+            "end-to-end-autonomous-driving",
+            "perception-prediction-planning"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Bin-ze/BEVFormer_segmentation_detection",
+          "desc": "Implemented BEVFormer support for BEV segmentation",
+          "stars": 167,
+          "forks": 18,
+          "license": "Apache-2.0",
+          "url": "https://github.com/Bin-ze/BEVFormer_segmentation_detection",
+          "updated": "2026-12-24T12:35:24Z",
+          "keyword": "bev-segmentation",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "adept-thu/GraphBEV",
+          "desc": "[ECCV2024] This is the official implementation of GraphBEV, a BEV multi-modal framework for autonomous driving perception, e.g., 3D object detection and semantic map segmentation.",
+          "stars": 139,
+          "forks": 14,
+          "license": "Apache-2.0",
+          "url": "https://github.com/adept-thu/GraphBEV",
+          "updated": "2026-12-15T14:18:42Z",
+          "keyword": "bev-segmentation",
+          "topics": [
+            "3d-object-detection",
+            "autonomous-driving",
+            "multi-modal"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "petercorke/robotics-toolbox-python",
+          "desc": "Robotics Toolbox for Python",
+          "stars": 3657,
+          "forks": 670,
+          "license": "MIT",
+          "url": "https://github.com/petercorke/robotics-toolbox-python",
+          "updated": "2026-12-24T08:01:29Z",
+          "keyword": "motion-planning",
+          "topics": [
+            "dynamics",
+            "hessian",
+            "jacobian",
+            "kinematics",
+            "motion-planning",
+            "python",
+            "robot-manipulator",
+            "robotics",
+            "robotics-control",
+            "robotics-simulation",
+            "robotics-toolbox",
+            "trajectory-generation"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "NVlabs/curobo",
+          "desc": "CUDA Accelerated Robot Library",
+          "stars": 2105,
+          "forks": 426,
+          "license": "Apache-2.0",
+          "url": "https://github.com/NVlabs/curobo",
+          "updated": "2026-12-24T07:59:54Z",
+          "keyword": "motion-planning",
+          "topics": [
+            "cuda",
+            "inverse-kinematics",
+            "motion-planning",
+            "pytorch",
+            "robotics",
+            "trajectory-optimization",
+            "tsdf"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "huangwl18/VoxPoser",
+          "desc": "VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models",
+          "stars": 842,
+          "forks": 113,
+          "license": "MIT",
+          "url": "https://github.com/huangwl18/VoxPoser",
+          "updated": "2026-12-21T21:30:45Z",
+          "keyword": "motion-planning",
+          "topics": [
+            "embodied-ai",
+            "foundation-models",
+            "large-language-models",
+            "motion-planning",
+            "robotic-manipulation",
+            "robotics",
+            "vision-language-model"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "ZikangZhou/QCNet",
+          "desc": "[CVPR 2023] Query-Centric Trajectory Prediction",
+          "stars": 815,
+          "forks": 120,
+          "license": "Apache-2.0",
+          "url": "https://github.com/ZikangZhou/QCNet",
+          "updated": "2026-12-21T06:20:49Z",
+          "keyword": "motion-prediction",
+          "topics": [
+            "argoverse",
+            "autonomous-driving",
+            "behavior-prediction",
+            "cvpr2023",
+            "motion-forecasting",
+            "motion-prediction",
+            "trajectory-prediction",
+            "waymo-open-dataset"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "crowdbotp/OpenTraj",
+          "desc": "Human Trajectory Prediction Dataset Benchmark (ACCV 2020)",
+          "stars": 574,
+          "forks": 111,
+          "license": "MIT",
+          "url": "https://github.com/crowdbotp/OpenTraj",
+          "updated": "2026-12-21T13:25:58Z",
+          "keyword": "motion-prediction",
+          "topics": [
+            "crowd-analysis",
+            "dataset",
+            "human-trajectory-prediction",
+            "motion-prediction",
+            "person-tracking",
+            "prediction",
+            "self-driving-car",
+            "trajectory-prediction",
+            "trajectory-prediction-benchmark"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "una-dinosauria/human-motion-prediction",
+          "desc": "Simple baselines and RNNs for predicting human motion in tensorflow. Presented at CVPR 17.",
+          "stars": 421,
+          "forks": 137,
+          "license": "MIT",
+          "url": "https://github.com/una-dinosauria/human-motion-prediction",
+          "updated": "2026-10-23T09:07:43Z",
+          "keyword": "motion-prediction",
+          "topics": [
+            "computer-vision",
+            "cvpr-2017",
+            "tensorflow"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "obendidi/trackflow",
+          "desc": "All-in-one local tool for tracking, searching, and analyzing video (Apache-2.0): one-command ONNX/CUDA/TensorRT tracking, Parquet exports, line counting, text search, visual inspector, floorplan & WebGPU demo.",
+          "stars": 526,
+          "forks": 172,
+          "license": "Apache-2.0",
+          "url": "https://github.com/obendidi/trackflow",
+          "updated": "2026-12-07T01:23:09Z",
+          "keyword": "bytetrack",
+          "topics": [
+            "botsort",
+            "bytetrack",
+            "computer-vision",
+            "homography",
+            "multi-object-tracking",
+            "object-tracking",
+            "onnxruntime",
+            "people-tracking",
+            "re-identification",
+            "rf-detr",
+            "rtdetr",
+            "webgpu"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "aparsoft/yolo-streamlit-detection-tracking",
+          "desc": "YOLO Vision Studio: a free, open-source Streamlit app for detection, segmentation, pose, text prompts (YOLO World, YOLOE) and tracking with honest counts. Built on Ultralytics YOLO26.",
+          "stars": 435,
+          "forks": 170,
+          "license": "Apache-2.0",
+          "url": "https://github.com/aparsoft/yolo-streamlit-detection-tracking",
+          "updated": "2026-12-22T01:58:12Z",
+          "keyword": "bytetrack",
+          "topics": [
+            "bytetrack",
+            "computer-vision",
+            "instance-segmentation",
+            "machine-learning",
+            "object-detection",
+            "object-tracker",
+            "people-counting",
+            "pose-estimation",
+            "rt-detr",
+            "streamlit",
+            "streamlit-application",
+            "tracking-algorithm",
+            "tracking-by-detection",
+            "ultralytics",
+            "yolo",
+            "yolo-world",
+            "yolo26",
+            "yoloe"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "DanceTrack/DanceTrack",
+          "desc": "[CVPR2022] DanceTrack: Multiple Object Tracking in Uniform Appearance and Diverse Motion",
+          "stars": 478,
+          "forks": 41,
+          "license": "MIT",
+          "url": "https://github.com/DanceTrack/DanceTrack",
+          "updated": "2026-12-11T11:49:40Z",
+          "keyword": "dancetrack",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "GerardMaggiolino/Deep-OC-SORT",
+          "desc": "https://arxiv.org/abs/2302.11813",
+          "stars": 287,
+          "forks": 25,
+          "license": "MIT",
+          "url": "https://github.com/GerardMaggiolino/Deep-OC-SORT",
+          "updated": "2026-12-07T13:50:12Z",
+          "keyword": "oc-sort",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "Picsart-AI-Research/LIVE-Layerwise-Image-Vectorization",
+          "desc": "[CVPR 2022 Oral] Towards Layer-wise Image Vectorization",
+          "stars": 634,
+          "forks": 65,
+          "license": "Apache-2.0",
+          "url": "https://github.com/Picsart-AI-Research/LIVE-Layerwise-Image-Vectorization",
+          "updated": "2026-12-14T23:13:10Z",
+          "keyword": "oral towards",
+          "topics": [
+            "image-vectorization"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "hzwer/WACV2024-SAFA",
+          "desc": "WACV2024 - Scale-Adaptive Feature Aggregation for Efficient Space-Time Video Super-Resolution",
+          "stars": 172,
+          "forks": 11,
+          "license": "MIT",
+          "url": "https://github.com/hzwer/WACV2024-SAFA",
+          "updated": "2026-10-06T05:52:30Z",
+          "keyword": "feature aggregation",
+          "topics": [
+            "computer-vision",
+            "deep-learning",
+            "super-resolution",
+            "video-processing"
+          ],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "zehuichen123/AutoAlignV2",
+          "desc": "[ECCV2022, IJCAI2022] AutoAlignV2: Deformable Feature Aggregation for Dynamic Multi-Modal 3D Object Detection",
+          "stars": 156,
+          "forks": 15,
+          "license": "Apache-2.0",
+          "url": "https://github.com/zehuichen123/AutoAlignV2",
+          "updated": "2026-10-25T03:12:36Z",
+          "keyword": "feature aggregation",
+          "topics": [],
+          "sub_label": "媒体处理",
+          "cat_label": "媒体处理"
+        },
+        {
+          "name": "zgspose/DSTA",
+          "desc": "This is the code of our paper \"Video-Based Human Pose Regression via Decoupled Space-Time Aggregation\".",
+          "stars": 132,
+          "forks": 14,
+          "license": "Apache-2.0",
+          "url": "https://github.com/zgspose/DSTA",
+          "updated": "2026-12-04T21:37:24Z",
+          "keyword": "aggregation video",
+          "topics": [],
           "sub_label": "媒体处理",
           "cat_label": "媒体处理"
         }
@@ -391829,5 +392386,5 @@
       ]
     }
   ],
-  "updated": "2026-12-24 12:16:45"
+  "updated": "2026-12-24 16:03:42"
 }
